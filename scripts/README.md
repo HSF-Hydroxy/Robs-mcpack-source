@@ -34,9 +34,24 @@
 
 | 开关 | 作用 |
 |---|---|
+| `-Token` | GitHub PAT，给了就自动建 Release 并上传 .mrpack（也可用 `$env:GH_TOKEN`） |
 | `-SkipPush` | 只在本机提交和打 tag |
 | `-SkipMrpack` | 不生成 .mrpack |
+| `-NoRelease` | 推送但跳过建 Release / 上传附件 |
 | `-ClientOnly` | mrpack 标记为纯客户端（client required / server unsupported） |
+
+### 自动上传附件
+
+```powershell
+$env:GH_TOKEN = 'ghp_xxxxxxxx'
+.\scripts\release.ps1 -Version 1.2 -Note "加 xxx"
+```
+
+脚本会 `POST /repos/<owner>/<repo>/releases` 建 Release，再把 `dist/` 里的 `.mrpack` 作为附件上传（126 MB 走 `uploads.github.com`，几分钟）。
+
+Token 权限：classic token 勾 `repo`；fine-grained token 给 `Contents: Read and write`。建在 <https://github.com/settings/tokens>。
+
+不给 token 时脚本只打印发版链接，附件要自己在网页拖。
 
 ## 注意
 
