@@ -1,0 +1,44 @@
+# 发版脚本
+
+三个脚本，对应三种场景。
+
+## 日常：只更新产物
+
+```powershell
+.\scripts\export-packwiz.ps1
+```
+
+清空 `pack/` → `mcman export packwiz` → 反斜杠改正斜杠 → 重算 `pack.toml` 的 index 哈希 → 校验全部条目的 sha256。
+
+> 必须先清空：`mcman export packwiz` 不清理输出目录，删掉的 mod 会一直残留在 `pack/` 里。
+
+## 出包：生成可导入的 .mrpack
+
+```powershell
+.\scripts\build-mrpack.ps1 -Version 1.1 -Note "加 clangor 音效资源包"
+```
+
+`config/` → `overrides/`，生成带 sha1/sha256/sha512 的 `modrinth.index.json`，输出到 `dist/<包名>-<版本>.mrpack`。
+
+> 不要用 `mcman export mrpack`：mcman 0.4.5 只认 `overrides/`，而本仓库内容在 `config/`，它只会产出一个 273 字节的空包（`files: []`）。
+
+## 发版：一条命令跑完
+
+```powershell
+.\scripts\release.ps1 -Version 1.2 -Note "加 xxx，修 yyy"
+```
+
+依次执行：检查仓库干净 → 导出 packwiz → 打包 mrpack → commit → 打 tag → `git push origin main --tags`，最后打印 GitHub 发版链接。把 `dist/` 里的 `.mrpack` 拖进附件即可。
+
+常用开关：
+
+| 开关 | 作用 |
+|---|---|
+| `-SkipPush` | 只在本机提交和打 tag |
+| `-SkipMrpack` | 不生成 .mrpack |
+| `-ClientOnly` | mrpack 标记为纯客户端（client required / server unsupported） |
+
+## 注意
+
+- 脚本是 UTF-8 **带 BOM** 的。用别的编辑器改完若丢了 BOM，Windows PowerShell 5.1 会按 GBK 解析而报语法错。
+- 改包只改 `config/`。`pack/` 是产物，手改会在下次导出时被覆盖。
