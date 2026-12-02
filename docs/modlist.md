@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **81** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **82** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -12,7 +12,7 @@
 | HUD 与界面 | 10 |
 | 玩法与生存 | 22 |
 | 音效 | 1 |
-| 库与前置 | 16 |
+| 库与前置 | 17 |
 
 ## 性能优化 (14)
 
@@ -119,7 +119,7 @@
 | --- | --- | --- |
 | Clangor | 2.1.4-fabric-1.21.11 | Forge your blade's voice. Drop, pack, and clash. |
 
-## 库与前置 (16)
+## 库与前置 (17)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -129,7 +129,7 @@
 | Fabric API | 0.141.1+1.21.11 | Core API module providing key hooks and intercompatibility features. |
 | Fabric Language Kotlin | 1.13.8+kotlin.2.3.0 | Fabric language module for Kotlin. |
 | Forge Config API Port | 21.11.1 | Provides NeoForge's & Forge's config systems to other modding ecosystems. Designed for a multi-loader archi... |
-| JamLib | 1.3.6+1.21.11 | The platform-agnostic library used in all of JamCore's mods |
+| JamLib | 2.0.0+1.21.11 | The platform-agnostic library used in all of JamCore's mods |
 | libIPN | 6.6.2 | Inventory Profiles Next Settings and GUI Library |
 | LibJF | 3.19.8 | Library mod by JFronny |
 | MaLiLib | 0.27.5 | A library mod required by masa's client-side mods |
@@ -139,6 +139,7 @@
 | Resource Pack Options | 4.14.1 | Config menus for resource packs |
 | StrawberryLib | 1.21.11-r4 | A silly common code library for my mods |
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
+| YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
 ## 资源包 (19)
 

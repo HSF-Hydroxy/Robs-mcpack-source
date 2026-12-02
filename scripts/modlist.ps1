@@ -36,7 +36,7 @@ $Rules = @(
     @{ cat = 'HUD 与界面'; pattern = 'jade|minihud|durabilitytooltip|skinlayers|modmenu|chathuds|chatheads|sidebar|transition|craftspawneggs|tweakeroo|appleskin|enchantix|bookshelfinspector|imblocker' }
     @{ cat = '玩法与生存';   pattern = 'waystone|warp|tpa|home|claims|ftb|ultimine|veinminer|diggus|spawner|oneblock|mobgriefing|grind|taxfree|universal|enchant|luckperms|structure|dungeons|terralith|farmersdelight|carpet|corpses|gravestone|spiceoffabric|litematica|locomotion|silk|creeperfireworks|farmingforblockheads|kleeslabs|rightclickharvest|tradecycling' }
     @{ cat = '音效';       pattern = 'clangor|sound|audio|ambience|music' }
-    @{ cat = '库与前置';   pattern = 'fabricapi|fabriclanguagekotlin|architectury|balm|clothconfig|puzzleslib|supermartijn|libjf|midnightlib|malilib|playeranimationlibrary|strawberrylib|forgeconfigapiport|yacl|collective|respackopts|libipn|indium|jamlib|resourceful' }
+    @{ cat = '库与前置';   pattern = 'fabricapi|fabriclanguagekotlin|architectury|balm|clothconfig|puzzleslib|supermartijn|libjf|midnightlib|malilib|playeranimationlibrary|strawberrylib|forgeconfigapiport|yacl|yetanotherconfiglib|collective|respackopts|libipn|indium|jamlib|resourceful' }
 )
 
 function Get-Category($id, $name) {
