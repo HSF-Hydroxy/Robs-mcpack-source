@@ -1,6 +1,19 @@
 # 发版脚本
 
-三个脚本，对应三种场景。
+四个脚本，对应四种场景。
+
+## 看模组清单
+
+```powershell
+.\scripts\modlist.ps1
+```
+
+读 `config/mods/*.jar` 里的 `fabric.mod.json`，按关键词规则分类，输出：
+
+- `docs/modlist.md` —— 分组表格，模组名带 Modrinth 链接
+- `docs/modlist.csv` —— 扁平表，可丢进 Excel
+
+分类规则写在脚本的 `$Rules` 里，第一条命中的生效；想改分类直接改那张表。
 
 ## 日常：只更新产物
 
