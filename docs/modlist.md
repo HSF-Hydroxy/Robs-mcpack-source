@@ -1,19 +1,20 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **71** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **82** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
-| 性能优化 | 13 |
+| 性能优化 | 14 |
 | 光影与渲染 | 6 |
+| 动画与模型 | 3 |
 | 地图 | 4 |
-| 背包与仓库 | 4 |
-| HUD 与界面 | 8 |
-| 玩法与生存 | 20 |
+| 背包与仓库 | 5 |
+| HUD 与界面 | 10 |
+| 玩法与生存 | 23 |
 | 音效 | 1 |
-| 库与前置 | 15 |
+| 库与前置 | 16 |
 
-## 性能优化 (13)
+## 性能优化 (14)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -22,6 +23,7 @@
 | Dynamic FPS | 3.11.3 | Reduce resource usage while Minecraft is in the background or idle. |
 | EntityCulling | 1.9.5 | This mod uses async path-tracing to hide Tiles/Entities that are not visible. |
 | FastChest | 1.6+1.21.9 | Makes chests use static block models for improved performance. |
+| fast-leaf-decay | 1.0.0 | This is an example description! Tell everyone what your mod is about! |
 | ImmediatelyFast | 1.14.1+1.21.11 | Speed up and optimize immediate mode rendering in Minecraft |
 | lazyDFU [UNOFFICIAL PORT] | 1.1 | This is an unofficial port of the LazyDFU mod to previously unsupported versions. The original author of th... |
 | Lithium | 0.21.2+mc1.21.11 | Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance im... |
@@ -42,6 +44,14 @@
 | Mo Glass | 1.12-MC1.21.11 | Adds glass stairs and glass slabs to Minecraft. |
 | Visuality | 0.7.12+1.21.11 | Little visual improvements by adding a bunch of new particles. |
 
+## 动画与模型 (3)
+
+| 模组 | 版本 | 说明 |
+| --- | --- | --- |
+| Fancy World Animations | 1.3.12 | Adds a bunch of animations to the world to make it feel more alive. |
+| Punchy | 3.2b | First-person animations. Special thanks to Godku for the support. |
+| Punchy Moves | 1.0.9-b | Third-person character animation, shoulder camera, expressions and emotes. |
+
 ## 地图 (4)
 
 | 模组 | 版本 | 说明 |
@@ -51,29 +61,32 @@
 | Xaero's Minimap | 25.3.5 | The most vanilla-looking minimap for Minecraft. |
 | Xaero's World Map | 1.40.6 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
 
-## 背包与仓库 (4)
+## 背包与仓库 (5)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Inventory HUD + | 3.4.29 | This mod will show you your inventory while playing. Enjoy! |
 | Inventory Profiles Next | 2.2.3 | Inventory Profiles Next |
 | Just Enough Items | 27.4.0.15 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
+| TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
 
-## HUD 与界面 (8)
+## HUD 与界面 (10)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | 3d-Skin-Layers | 1.10.1 | Renders the player skin layer in 3d |
 | AppleSkin | 3.0.7+mc1.21.11 | Adds various food-related HUD improvements |
+| Bookshelf Inspector | 2.4 | Inspect any book in a chiseled bookshelf. |
 | Craft Spawn Eggs | 1-v2.3.1 | Adds a crafting recipe for every spawm egg |
 | Durability Tooltip | 1.1.6 | Durability Tooltip shows you the durability of an item! |
+| IMBlocker | 6.2.3 | Blocks Input Methods when you're not using it. 在你不打字的时候自动关闭输入法 |
 | Jade | 21.1.1+fabric | Minecraft mod shows what you are looking at. (Hwyla fork) |
 | MiniHUD | 0.38.2 | Configurable "mini-F3" info lines, and various overlay renderers |
 | Mod Menu | 17.0.0-beta.2 | Adds a mod menu to view the list of mods you have installed. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (20)
+## 玩法与生存 (23)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -85,6 +98,7 @@
 | Farmer's Delight | 1.21.11-3.4.6+refabricated | A cozy expansion to farming and cooking! |
 | Farming for Blockheads | 21.11.5 | Adds a seed market with a search bar and a scrolling grid and more farming utilities. |
 | Grind Enchantments | 4.1.0+1.21.11-pre2 | This mod adds a few new features to the grindstone. |
+| KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
 | Locomotion | 0.1.12 | An animation overhaul mod |
 | LuckPerms | 5.5.21 | A permissions plugin (mod) |
@@ -92,9 +106,11 @@
 | OneBlock | 2.3.13 | The One Block mod! |
 | Open Parties and Claims | 0.25.8 | This mod adds the ability to claim and to forceload world chunks, as well as create and manage player parti... |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
+| Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
 | Simple-Warp-Tpa-Home | 1.21.11-1.0.0 | 轻量级玩家传送模组，支持TPA，Home，Warp功能，无需配置即装即用 |
 | Tax Free Levels | 1.4.16 | Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level. |
+| Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
 | Universal Enchants | 21.11.2 | Better enchantments! Use them on all tools and weapons. Infinity crossbow, or looting trident anyone? |
 | Waystones | 21.11.4 | Teleport back to activated waystones. For Survival, Adventure or Servers. |
 
@@ -104,7 +120,7 @@
 | --- | --- | --- |
 | Clangor | 2.1.4-fabric-1.21.11 | Forge your blade's voice. Drop, pack, and clash. |
 
-## 库与前置 (15)
+## 库与前置 (16)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -114,6 +130,7 @@
 | Fabric API | 0.141.1+1.21.11 | Core API module providing key hooks and intercompatibility features. |
 | Fabric Language Kotlin | 1.13.8+kotlin.2.3.0 | Fabric language module for Kotlin. |
 | Forge Config API Port | 21.11.1 | Provides NeoForge's & Forge's config systems to other modding ecosystems. Designed for a multi-loader archi... |
+| JamLib | 1.3.6+1.21.11 | The platform-agnostic library used in all of JamCore's mods |
 | libIPN | 6.6.2 | Inventory Profiles Next Settings and GUI Library |
 | LibJF | 3.19.8 | Library mod by JFronny |
 | MaLiLib | 0.27.5 | A library mod required by masa's client-side mods |
@@ -124,13 +141,14 @@
 | StrawberryLib | 1.21.11-r4 | A silly common code library for my mods |
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 
-## 资源包 (17)
+## 资源包 (19)
 
 - Better Lanterns v1.3.1 - 1.21.11.zip
 - Better-Leaves-(Programmer-Art)-9.5.zip
 - Clangor Dungeons Soundpack v2.0.0.zip
 - Emissive Glowing Ores (26.3).zip
 - Fast Better Grass.zip
+- Just 3D Potions 1.2.zip
 - Low Shield.zip
 - LowOnFire v1.21.11§8.zip
 - Re-covered.zip
@@ -140,6 +158,7 @@
 - Sodium(钠)模组汉化包7.1.zip
 - TB Textures Cobblemon-fabric-1.5.zip
 - Terralith Language Fix 1.1.1.zip
+- Visual Effects+.zip
 - visual_armor_trims_4.1.zip
 - Waystones Emissive.zip
 - xaero的地图汉化.zip
