@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **82** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **81** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | 地图 | 4 |
 | 背包与仓库 | 5 |
 | HUD 与界面 | 10 |
-| 玩法与生存 | 23 |
+| 玩法与生存 | 22 |
 | 音效 | 1 |
 | 库与前置 | 16 |
 
@@ -86,7 +86,7 @@
 | Mod Menu | 17.0.0-beta.2 | Adds a mod menu to view the list of mods you have installed. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (23)
+## 玩法与生存 (22)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -100,7 +100,6 @@
 | Grind Enchantments | 4.1.0+1.21.11-pre2 | This mod adds a few new features to the grindstone. |
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
-| Locomotion | 0.1.12 | An animation overhaul mod |
 | LuckPerms | 5.5.21 | A permissions plugin (mod) |
 | Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
 | OneBlock | 2.3.13 | The One Block mod! |
