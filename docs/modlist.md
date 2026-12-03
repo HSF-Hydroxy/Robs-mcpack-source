@@ -1,11 +1,11 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **82** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **83** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 性能优化 | 14 |
-| 光影与渲染 | 6 |
+| 光影与渲染 | 7 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
 | 背包与仓库 | 5 |
@@ -21,7 +21,7 @@
 | Clumps | 29.0.0.1 | Clumps xp orbs together. |
 | Cull Leaves | 4.1.1.1 | Adds culling to leaf blocks, providing a huge performance boost over vanilla. |
 | Dynamic FPS | 3.11.3 | Reduce resource usage while Minecraft is in the background or idle. |
-| EntityCulling | 1.9.5 | This mod uses async path-tracing to hide Tiles/Entities that are not visible. |
+| EntityCulling | 1.12.2 | This mod uses async path-tracing to hide Tiles/Entities that are not visible. |
 | FastChest | 1.6+1.21.9 | Makes chests use static block models for improved performance. |
 | fast-leaf-decay | 1.0.0 | This is an example description! Tell everyone what your mod is about! |
 | ImmediatelyFast | 1.14.1+1.21.11 | Speed up and optimize immediate mode rendering in Minecraft |
@@ -33,7 +33,7 @@
 | Sodium | 0.8.2+mc1.21.11 | Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, w... |
 | Sodium Extra | 0.8.3+mc1.21.11 | Features that shouldn't be in Sodium. |
 
-## 光影与渲染 (6)
+## 光影与渲染 (7)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -42,6 +42,7 @@
 | Iris | 1.10.4+mc1.21.11 | A modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs |
 | LambDynamicLights | 4.9.1+1.21.11 | The most feature-complete dynamic lighting mod. |
 | Mo Glass | 1.12-MC1.21.11 | Adds glass stairs and glass slabs to Minecraft. |
+| Polytone | 1.21.11-6.6.0 | Your Resource Packs Best Friend |
 | Visuality | 0.7.12+1.21.11 | Little visual improvements by adding a bunch of new particles. |
 
 ## 动画与模型 (3)
@@ -151,12 +152,12 @@
 - Just 3D Potions 1.2.zip
 - Low Shield.zip
 - LowOnFire v1.21.11§8.zip
+- Polaris1.5-FD-Knives.zip
 - Re-covered.zip
 - Re-covered.zip.rpo
 - Redstone Tweaks 2.5.3.zip
 - Redstone Tweaks 2.5.3.zip.rpo
 - Sodium(钠)模组汉化包7.1.zip
-- TB Textures Cobblemon-fabric-1.5.zip
 - Terralith Language Fix 1.1.1.zip
 - Visual Effects+.zip
 - visual_armor_trims_4.1.zip

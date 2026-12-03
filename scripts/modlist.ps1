@@ -29,7 +29,7 @@ if (-not (Test-Path $modsDir)) { throw '缺少 config\mods' }
 # 分类规则：第一条命中的生效。pattern 匹配「去掉 _ - 空格并小写」后的 id+name。
 $Rules = @(
     @{ cat = '性能优化';   pattern = 'sodium|lithium|immediatelyfast|entityculling|dynamicfps|smoothboot|moreculling|cullleaves|lazydfu|ferritecore|modernfix|noisium|krypton|memoryleakfix|enhancedblockentities|alternatecurrent|clumps|fastchest|fastleafdecay' }
-    @{ cat = '光影与渲染'; pattern = 'iris|optifine|continuum|complementary|lambdynamiclights|dynamiclights|distanthorizons|visuality|moglass|emissive|continuity|canvas|shaders' }
+    @{ cat = '光影与渲染'; pattern = 'iris|optifine|continuum|complementary|lambdynamiclights|dynamiclights|distanthorizons|visuality|moglass|emissive|continuity|canvas|shaders|polytone' }
     @{ cat = '动画与模型'; pattern = 'punchy|punchymoves|fwa' }
     @{ cat = '地图';       pattern = 'xaero|journeymap|voxelmap|mapmod|worldmap|minimap|zoom' }
     @{ cat = '背包与仓库'; pattern = 'inventory|travelersbackpack|sophisticated|storagedrawers|appliedenergistics|rebornstorage|jei|justenoughitems|emi|trashslot' }
