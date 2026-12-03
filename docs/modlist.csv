@@ -31,7 +31,7 @@
 "库与前置","architectury","Architectury","19.0.1","shedaniel","LGPL-3","*",,"architectury-19.0.1-fabric.jar","A intermediary api aimed to ease developing multiplatform mods."
 "库与前置","balm","Balm","21.11.6","BlayTheNinth","All Rights Reserved","*",,"balm-fabric-1.21.11-21.11.6.jar","Abstraction Layer (but not really) for Blay's multiplatform mods"
 "库与前置","cloth-config","Cloth Config v20","21.11.153","shedaniel","GNU LGPLv3",,,"cloth-config-21.11.153-fabric.jar","An API for config screens."
-"库与前置","fabric-api","Fabric API","0.141.1+1.21.11","FabricMC","Apache-2.0","*",,"fabric-api-0.141.1+1.21.11.jar","Core API module providing key hooks and intercompatibility features."
+"库与前置","fabric-api","Fabric API","0.141.6+1.21.11","FabricMC","Apache-2.0","*",,"fabric-api-0.141.6+1.21.11.jar","Core API module providing key hooks and intercompatibility features."
 "库与前置","fabric-language-kotlin","Fabric Language Kotlin","1.13.8+kotlin.2.3.0","FabricMC","Apache-2.0",,,"fabric-language-kotlin-1.13.8+kotlin.2.3.0.jar","Fabric language module for Kotlin."
 "库与前置","forgeconfigapiport","Forge Config API Port","21.11.1","Fuzs","MPL-2.0","*",,"ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar","Provides NeoForge's & Forge's config systems to other modding ecosystems. Designed for a multi-loader architecture."
 "库与前置","jamlib","JamLib","2.0.0+1.21.11","Jamalam","MIT","*",,"jamlib-fabric-2.0.0+1.21.11.jar","The platform-agnostic library used in all of JamCore's mods"

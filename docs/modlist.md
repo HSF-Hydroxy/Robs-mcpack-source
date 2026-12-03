@@ -127,7 +127,7 @@
 | Architectury | 19.0.1 | A intermediary api aimed to ease developing multiplatform mods. |
 | Balm | 21.11.6 | Abstraction Layer (but not really) for Blay's multiplatform mods |
 | Cloth Config v20 | 21.11.153 | An API for config screens. |
-| Fabric API | 0.141.1+1.21.11 | Core API module providing key hooks and intercompatibility features. |
+| Fabric API | 0.141.6+1.21.11 | Core API module providing key hooks and intercompatibility features. |
 | Fabric Language Kotlin | 1.13.8+kotlin.2.3.0 | Fabric language module for Kotlin. |
 | Forge Config API Port | 21.11.1 | Provides NeoForge's & Forge's config systems to other modding ecosystems. Designed for a multi-loader archi... |
 | JamLib | 2.0.0+1.21.11 | The platform-agnostic library used in all of JamCore's mods |
