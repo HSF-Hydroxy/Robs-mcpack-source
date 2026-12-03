@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **83** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **79** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -10,9 +10,9 @@
 | 地图 | 4 |
 | 背包与仓库 | 5 |
 | HUD 与界面 | 10 |
-| 玩法与生存 | 22 |
+| 玩法与生存 | 19 |
 | 音效 | 1 |
-| 库与前置 | 17 |
+| 库与前置 | 16 |
 
 ## 性能优化 (14)
 
@@ -87,7 +87,7 @@
 | Mod Menu | 17.0.0-beta.2 | Adds a mod menu to view the list of mods you have installed. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (22)
+## 玩法与生存 (19)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -101,14 +101,11 @@
 | Grind Enchantments | 4.1.0+1.21.11-pre2 | This mod adds a few new features to the grindstone. |
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
-| LuckPerms | 5.5.21 | A permissions plugin (mod) |
 | Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
-| OneBlock | 2.3.13 | The One Block mod! |
 | Open Parties and Claims | 0.25.8 | This mod adds the ability to claim and to forceload world chunks, as well as create and manage player parti... |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
-| Simple-Warp-Tpa-Home | 1.21.11-1.0.0 | 轻量级玩家传送模组，支持TPA，Home，Warp功能，无需配置即装即用 |
 | Tax Free Levels | 1.4.16 | Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level. |
 | Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
 | Universal Enchants | 21.11.2 | Better enchantments! Use them on all tools and weapons. Infinity crossbow, or looting trident anyone? |
@@ -120,7 +117,7 @@
 | --- | --- | --- |
 | Clangor | 2.1.4-fabric-1.21.11 | Forge your blade's voice. Drop, pack, and clash. |
 
-## 库与前置 (17)
+## 库与前置 (16)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -138,7 +135,6 @@
 | Player Animation Library | 1.1.6+mc.1.21.11 | A library that allows mods to animate the player, in a way that doesn't conflict with other mods. (and much... |
 | Puzzles Lib | 21.11.6 | Why it's called Puzzles, you ask? That's the puzzle! |
 | Resource Pack Options | 4.14.1 | Config menus for resource packs |
-| StrawberryLib | 1.21.11-r4 | A silly common code library for my mods |
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
