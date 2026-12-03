@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **79** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **81** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -8,9 +8,9 @@
 | 光影与渲染 | 7 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
-| 背包与仓库 | 5 |
+| 背包与仓库 | 6 |
 | HUD 与界面 | 10 |
-| 玩法与生存 | 19 |
+| 玩法与生存 | 20 |
 | 音效 | 1 |
 | 库与前置 | 16 |
 
@@ -62,12 +62,13 @@
 | Xaero's Minimap | 26.6.2 | The most vanilla-looking minimap for Minecraft. |
 | Xaero's World Map | 1.47.2 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
 
-## 背包与仓库 (5)
+## 背包与仓库 (6)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Inventory HUD + | 3.4.29 | This mod will show you your inventory while playing. Enjoy! |
 | Inventory Profiles Next | 2.2.3 | Inventory Profiles Next |
+| Just Enough Items | 27.38.0.97 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
 | Just Enough Items | 27.4.0.15 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
 | TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
@@ -87,12 +88,13 @@
 | Mod Menu | 17.0.0-beta.2 | Adds a mod menu to view the list of mods you have installed. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (19)
+## 玩法与生存 (20)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Carpet Mod | 1.4.194+v251223 | Carpet made out of fabric |
 | Convenient mobGriefing | 2.2.0 | Gives more control over the mobGriefing game rule by splitting it into four. |
+| Crafting+ | 26.2 | 319 Quick and Enhanced Crafting Recipes |
 | CreeperFireworks | 1.0.2.1 | Replaces creeper griefing with a configurable set of options. |
 | Diggus Maximus Reborn | 1.7.7 | Mine ores more better! |
 | Dungeons and Taverns | 1-v5.1.0 | A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world. |
