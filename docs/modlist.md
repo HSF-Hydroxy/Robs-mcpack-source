@@ -58,9 +58,9 @@
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | WI Zoom | 1.7-MC1.21.11 | The zoom from the Wurst Client as a standalone mod. |
-| XaeroPlus | 2.30.4 | Xaero's WorldMap and MiniMap Extra Features |
-| Xaero's Minimap | 25.3.5 | The most vanilla-looking minimap for Minecraft. |
-| Xaero's World Map | 1.40.6 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
+| XaeroPlus | 2.37.2 | Xaero's WorldMap and MiniMap Extra Features |
+| Xaero's Minimap | 26.6.2 | The most vanilla-looking minimap for Minecraft. |
+| Xaero's World Map | 1.47.2 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
 
 ## 背包与仓库 (5)
 
@@ -142,11 +142,12 @@
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
-## 资源包 (19)
+## 资源包 (20)
 
 - Better Lanterns v1.3.1 - 1.21.11.zip
 - Better-Leaves-(Programmer-Art)-9.5.zip
 - Clangor Dungeons Soundpack v2.0.0.zip
+- Distant Horizons汉化材质包2.4.3-1.16.5-1.21.11.zip
 - Emissive Glowing Ores (26.3).zip
 - Fast Better Grass.zip
 - Just 3D Potions 1.2.zip
