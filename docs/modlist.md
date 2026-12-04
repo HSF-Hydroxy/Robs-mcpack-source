@@ -1,16 +1,16 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **81** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **79** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 性能优化 | 14 |
-| 光影与渲染 | 7 |
+| 光影与渲染 | 6 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
 | 背包与仓库 | 6 |
 | HUD 与界面 | 10 |
-| 玩法与生存 | 20 |
+| 玩法与生存 | 19 |
 | 音效 | 1 |
 | 库与前置 | 16 |
 
@@ -33,7 +33,7 @@
 | Sodium | 0.8.2+mc1.21.11 | Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, w... |
 | Sodium Extra | 0.8.3+mc1.21.11 | Features that shouldn't be in Sodium. |
 
-## 光影与渲染 (7)
+## 光影与渲染 (6)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -42,7 +42,6 @@
 | Iris | 1.10.4+mc1.21.11 | A modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs |
 | LambDynamicLights | 4.9.1+1.21.11 | The most feature-complete dynamic lighting mod. |
 | Mo Glass | 1.12-MC1.21.11 | Adds glass stairs and glass slabs to Minecraft. |
-| Polytone | 1.21.11-6.6.0 | Your Resource Packs Best Friend |
 | Visuality | 0.7.12+1.21.11 | Little visual improvements by adding a bunch of new particles. |
 
 ## 动画与模型 (3)
@@ -88,7 +87,7 @@
 | Mod Menu | 17.0.0-beta.2 | Adds a mod menu to view the list of mods you have installed. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (20)
+## 玩法与生存 (19)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -104,7 +103,6 @@
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
 | Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
-| Open Parties and Claims | 0.25.8 | This mod adds the ability to claim and to forceload world chunks, as well as create and manage player parti... |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
@@ -140,7 +138,7 @@
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
-## 资源包 (20)
+## 资源包 (19)
 
 - Better Lanterns v1.3.1 - 1.21.11.zip
 - Better-Leaves-(Programmer-Art)-9.5.zip
@@ -158,7 +156,6 @@
 - Redstone Tweaks 2.5.3.zip.rpo
 - Sodium(钠)模组汉化包7.1.zip
 - Terralith Language Fix 1.1.1.zip
-- Visual Effects+.zip
 - visual_armor_trims_4.1.zip
 - Waystones Emissive.zip
 - xaero的地图汉化.zip
