@@ -1,10 +1,10 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **79** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **81** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
-| 性能优化 | 14 |
+| 性能优化 | 16 |
 | 光影与渲染 | 6 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
@@ -14,7 +14,7 @@
 | 音效 | 1 |
 | 库与前置 | 16 |
 
-## 性能优化 (14)
+## 性能优化 (16)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -25,6 +25,7 @@
 | FastChest | 1.6+1.21.9 | Makes chests use static block models for improved performance. |
 | fast-leaf-decay | 1.0.0 | This is an example description! Tell everyone what your mod is about! |
 | ImmediatelyFast | 1.14.1+1.21.11 | Speed up and optimize immediate mode rendering in Minecraft |
+| Krypton | 0.2.10 | A Fabric mod that optimizes the Minecraft networking stack and entity tracker. |
 | lazyDFU [UNOFFICIAL PORT] | 1.1 | This is an unofficial port of the LazyDFU mod to previously unsupported versions. The original author of th... |
 | Lithium | 0.21.2+mc1.21.11 | Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance im... |
 | More Culling | 1.6.1 | Processes main resources. |
@@ -32,6 +33,7 @@
 | Smooth Boot | 1 | This mod enhances CPU scheduling in Minecraft. As an unofficial fork of the Smooth Boot (Reloaded) mod, it ... |
 | Sodium | 0.8.2+mc1.21.11 | Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, w... |
 | Sodium Extra | 0.8.3+mc1.21.11 | Features that shouldn't be in Sodium. |
+| spark | 1.10.170 | spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies. |
 
 ## 光影与渲染 (6)
 

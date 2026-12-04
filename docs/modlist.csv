@@ -70,6 +70,7 @@
 "性能优化","fastchest","FastChest","1.6+1.21.9","Domi","MIT","client",,"fast-chest-1.6+1.21.9.jar","Makes chests use static block models for improved performance."
 "性能优化","fast-leaf-decay","fast-leaf-decay","1.0.0","Me!","CC0-1.0","*",,"fast-leaf-decay-fabric-1.0.0.jar","This is an example description! Tell everyone what your mod is about!"
 "性能优化","immediatelyfast","ImmediatelyFast","1.14.1+1.21.11","RK_01","LGPL-3.0","client",,"ImmediatelyFast-Fabric-1.14.1+1.21.11.jar","Speed up and optimize immediate mode rendering in Minecraft"
+"性能优化","krypton","Krypton","0.2.10","tuxed","LGPL-3.0","*",,"krypton-0.2.10.jar","A Fabric mod that optimizes the Minecraft networking stack and entity tracker."
 "性能优化","lazydfu","lazyDFU [UNOFFICIAL PORT]","1.1","1Influence","MIT","client",,"LazyDFU-[UNOFFICIAL]-1.21.11.jar","This is an unofficial port of the LazyDFU mod to previously unsupported versions. The original author of this mod is Astei."
 "性能优化","lithium","Lithium","0.21.2+mc1.21.11","JellySquid, 2No2Name","LGPL-3.0-only","*",,"lithium-fabric-0.21.2+mc1.21.11.jar","Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance improvements to the game."
 "性能优化","moreculling","More Culling","1.6.1","FX - PR0CESS, 1Foxy2","GPL-3.0-only","client",,"moreculling-fabric-1.21.11-1.6.1.jar","Processes main resources."
@@ -77,4 +78,5 @@
 "性能优化","smoothboot","Smooth Boot","1","1Influence","MIT","*",,"SmoothBoot+1.21.11-1.0.0.jar","This mod enhances CPU scheduling in Minecraft. As an unofficial fork of the Smooth Boot (Reloaded) mod, it adds support for new game versions."
 "性能优化","sodium","Sodium","0.8.2+mc1.21.11","JellySquid (jellysquid3)","Polyform-Shield-1.0.0","client",,"sodium-fabric-0.8.2+mc1.21.11.jar","Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, while fixing many graphical issues"
 "性能优化","sodium-extra","Sodium Extra","0.8.3+mc1.21.11","FlashyReese","LGPLv3","client",,"sodium-extra-fabric-0.8.3+mc1.21.11.jar","Features that shouldn't be in Sodium."
+"性能优化","spark","spark","1.10.170","Luck","GNU General Public License v3.0","*",,"spark-1.10.170-fabric.jar","spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies."
 "音效","clangor","Clangor","2.1.4-fabric-1.21.11","BD0518","ARR","client",,"clangor-2.1.4-fabric-1.21.11.jar","Forge your blade's voice. Drop, pack, and clash."
