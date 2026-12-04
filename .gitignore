@@ -3,6 +3,9 @@
 /cache/
 *.log
 
+# ---- packwiz export output: derived artifact, regenerate with scripts/export-packwiz.ps1 ----
+/pack/
+
 # ---- source archives: keep the .mrpack outside this repo ----
 *.mrpack
 
