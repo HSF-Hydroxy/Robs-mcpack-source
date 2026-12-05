@@ -61,7 +61,7 @@
 "玩法与生存","mr_mineable_spawner","Mineable Spawner","1-v2.3.6","Jodek","MIT","*",,"mineable-spawner-v2.3.6.jar","Mine spawners with a pickaxe (spawn eggs drop too!) Configurable"
 "玩法与生存","repurposed_structures","Repurposed Structures","7.6.1+1.21.11-fabric","TelepathicGrunt","GNU Lesser General Public License v3.0","*",,"repurposed_structures-7.6.1+1.21.11-fabric.jar","Adds more variations of vanilla structures and features!"
 "玩法与生存","rightclickharvest","Right Click Harvest","4.7.2+1.21.11","Jamalam","MIT","*",,"rightclickharvest-fabric-4.7.2-1.21.11.jar","Right click crops to harvest them - with style."
-"玩法与生存","rutils","RUtils","0.2.0","HH360","MIT","*",,"rutils-0.2.0.jar","Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no mixins and does not touch other mods."
+"玩法与生存","rutils","RUtils","0.3.0","HH360","MIT","*",,"rutils-0.3.0.jar","Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no mixins and does not touch other mods."
 "玩法与生存","silk-all","Silk (All modules)","1.11.5","jakobkmar, _F0X","GPL-3.0-or-later",,,"silk-all-1.11.5.jar","Silk is a Minecraft API for Kotlin"
 "玩法与生存","taxfreelevels","Tax Free Levels","1.4.16","Fourmisain","MIT","*",,"TaxFreeLevels-1.4.16-fabric-1.21.11.jar","Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level."
 "玩法与生存","trade_cycling","Trade Cycling","1.21.11-1.0.23","Max Henkel","All Rights Reserved","*",,"trade-cycling-fabric-1.21.11-1.0.23.jar","The trade cycling functionality from Easy Villagers."
