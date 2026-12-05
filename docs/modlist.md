@@ -10,10 +10,9 @@
 | 地图 | 4 |
 | 背包与仓库 | 6 |
 | HUD 与界面 | 12 |
-| 玩法与生存 | 20 |
+| 玩法与生存 | 21 |
 | 音效 | 1 |
 | 库与前置 | 16 |
-| 未分类 | 1 |
 
 ## 性能优化 (16)
 
@@ -92,7 +91,7 @@
 | NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (20)
+## 玩法与生存 (21)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -111,6 +110,7 @@
 | Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
+| RUtils | 0.1.0 | Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no m... |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
 | Tax Free Levels | 1.4.16 | Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level. |
 | Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
@@ -143,12 +143,6 @@
 | Resource Pack Options | 4.14.1 | Config menus for resource packs |
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
-
-## 未分类 ()
-
-| 模组 | 版本 | 说明 |
-| --- | --- | --- |
-| RUtils | 0.1.0 | Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no m... |
 
 ## 资源包 (23)
 
