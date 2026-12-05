@@ -10,7 +10,7 @@
 	fadeIn: 10
 	stay: 70
 	fadeOut: 20
-	subtitleType: "NAME"
+	subtitleType: "TIPS"
 	titleColors: {
 	}
 }
