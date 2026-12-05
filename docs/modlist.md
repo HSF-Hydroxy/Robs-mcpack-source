@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **84** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **85** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -13,6 +13,7 @@
 | 玩法与生存 | 20 |
 | 音效 | 1 |
 | 库与前置 | 16 |
+| 未分类 | 1 |
 
 ## 性能优化 (16)
 
@@ -143,7 +144,13 @@
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
-## 资源包 (21)
+## 未分类 ()
+
+| 模组 | 版本 | 说明 |
+| --- | --- | --- |
+| RUtils | 0.1.0 | Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no m... |
+
+## 资源包 (23)
 
 - Better Lanterns v1.3.1 - 1.21.11.zip
 - Better-Leaves-(Programmer-Art)-9.5.zip
@@ -166,6 +173,8 @@
 - visual_armor_trims_4.1.zip
 - Waystones Emissive.zip
 - xaero的地图汉化.zip
+- 农夫乐事汉化修正 1.0.zip
+- 群系俏皮话 1.0.zip
 
 ## 光影 (1)
 

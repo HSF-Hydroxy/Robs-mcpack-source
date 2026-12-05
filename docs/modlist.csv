@@ -66,6 +66,7 @@
 "玩法与生存","trade_cycling","Trade Cycling","1.21.11-1.0.23","Max Henkel","All Rights Reserved","*",,"trade-cycling-fabric-1.21.11-1.0.23.jar","The trade cycling functionality from Easy Villagers."
 "玩法与生存","universalenchants","Universal Enchants","21.11.2","Fuzs","MPL-2.0","*",,"UniversalEnchants-v21.11.2-mc1.21.11-Fabric.jar","Better enchantments! Use them on all tools and weapons. Infinity crossbow, or looting trident anyone?"
 "玩法与生存","waystones","Waystones","21.11.4","BlayTheNinth","All Rights Reserved","*",,"waystones-fabric-1.21.11-21.11.4.jar","Teleport back to activated waystones. For Survival, Adventure or Servers."
+"未分类","rutils","RUtils","0.1.0","HH360","MIT","*",,"rutils-0.1.0.jar","Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no mixins and does not touch other mods."
 "性能优化","clumps","Clumps","29.0.0.1","Jared","MIT","*",,"Clumps-fabric-1.21.11-29.0.0.1.jar","Clumps xp orbs together."
 "性能优化","cullleaves","Cull Leaves","4.1.1.1","Motschen, TeamMidnightDust","MIT","client",,"cullleaves-fabric-4.1.1.1+1.21.11.jar","Adds culling to leaf blocks, providing a huge performance boost over vanilla."
 "性能优化","dynamic_fps","Dynamic FPS","3.11.3","juliand665, LostLuma","MIT","client",,"dynamic-fps-3.11.3+minecraft-1.21.11-fabric.jar","Reduce resource usage while Minecraft is in the background or idle."
