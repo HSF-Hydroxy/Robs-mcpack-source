@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **81** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **83** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -9,8 +9,8 @@
 | 动画与模型 | 3 |
 | 地图 | 4 |
 | 背包与仓库 | 6 |
-| HUD 与界面 | 10 |
-| 玩法与生存 | 19 |
+| HUD 与界面 | 11 |
+| 玩法与生存 | 20 |
 | 音效 | 1 |
 | 库与前置 | 16 |
 
@@ -74,7 +74,7 @@
 | TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
 
-## HUD 与界面 (10)
+## HUD 与界面 (11)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -87,13 +87,15 @@
 | Jade | 21.1.1+fabric | Minecraft mod shows what you are looking at. (Hwyla fork) |
 | MiniHUD | 0.38.2 | Configurable "mini-F3" info lines, and various overlay renderers |
 | Mod Menu | 17.0.0-beta.2 | Adds a mod menu to view the list of mods you have installed. |
+| NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (19)
+## 玩法与生存 (20)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Carpet Mod | 1.4.194+v251223 | Carpet made out of fabric |
+| Carry On | 2.9.2 | Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place si... |
 | Convenient mobGriefing | 2.2.0 | Gives more control over the mobGriefing game rule by splitting it into four. |
 | Crafting+ | 26.2 | 319 Quick and Enhanced Crafting Recipes |
 | CreeperFireworks | 1.0.2.1 | Replaces creeper griefing with a configurable set of options. |
@@ -140,14 +142,16 @@
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
-## 资源包 (19)
+## 资源包 (21)
 
 - Better Lanterns v1.3.1 - 1.21.11.zip
 - Better-Leaves-(Programmer-Art)-9.5.zip
 - Clangor Dungeons Soundpack v2.0.0.zip
 - Distant Horizons汉化材质包2.4.3-1.16.5-1.21.11.zip
 - Emissive Glowing Ores (26.3).zip
+- enchant-icons-1.21.11-v1.3.zip
 - Fast Better Grass.zip
+- Fluid & Foolish 1.0.1.zip
 - Just 3D Potions 1.2.zip
 - Low Shield.zip
 - LowOnFire v1.21.11§8.zip
