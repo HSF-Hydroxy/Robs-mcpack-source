@@ -110,7 +110,7 @@
 | Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
-| RUtils | 0.1.0 | Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no m... |
+| RUtils | 0.2.0 | Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no m... |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
 | Tax Free Levels | 1.4.16 | Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level. |
 | Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
@@ -168,7 +168,7 @@
 - Waystones Emissive.zip
 - xaero的地图汉化.zip
 - 农夫乐事汉化修正 1.0.zip
-- 群系俏皮话 1.0.zip
+- 群系俏皮话 2.0.zip
 
 ## 光影 (1)
 
