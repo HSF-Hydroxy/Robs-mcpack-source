@@ -1,0 +1,16 @@
+{
+	enabled: true
+	showSubtitles: true
+	enableShadows: true
+	color: "WHITE"
+	colorType: "PRESET"
+	customColor: "#FFFFFF"
+	displayCooldown: 20
+	checkIntervalTicks: 5
+	fadeIn: 10
+	stay: 70
+	fadeOut: 20
+	subtitleType: "NAME"
+	titleColors: {
+	}
+}

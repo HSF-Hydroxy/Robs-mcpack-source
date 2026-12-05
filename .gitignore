@@ -18,3 +18,5 @@
 Thumbs.db
 desktop.ini
 .DS_Store
+# ssh 的 UserKnownHostsFile=NUL 在仓库里留下的空文件
+NUL

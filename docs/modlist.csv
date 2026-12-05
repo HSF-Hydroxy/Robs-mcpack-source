@@ -1,6 +1,7 @@
 ﻿"分类","ID","名称","版本","作者","许可证","环境","Modrinth","文件","说明"
 "HUD 与界面","skinlayers3d","3d-Skin-Layers","1.10.1","tr7zw","tr7zw Protective License",,,"skinlayers3d-fabric-1.10.1-mc1.21.11.jar","Renders the player skin layer in 3d"
 "HUD 与界面","appleskin","AppleSkin","3.0.7+mc1.21.11","squeek502","Unlicense","*",,"appleskin-fabric-mc1.21.11-3.0.7.jar","Adds various food-related HUD improvements"
+"HUD 与界面","biome-title","Biome title","1.0.1-beta-build_1","UNK_114514","CC BY-NC-SA 4.0","client",,"biome-title-1.0.1-beta-build_1.jar","This mod displays the biomes you pass by"
 "HUD 与界面","bookshelfinspector","Bookshelf Inspector","2.4","Lukasabbe","MIT","*",,"bookshelfinspector-fabric-2.4+1.21.11.jar","Inspect any book in a chiseled bookshelf."
 "HUD 与界面","mr_craft_spawneggs","Craft Spawn Eggs","1-v2.3.1","Jodek","CC-BY-NC-4.0","*",,"craft-spawn-eggs-v2.3.1.jar","Adds a crafting recipe for every spawm egg"
 "HUD 与界面","durabilitytooltip","Durability Tooltip","1.1.6","SuperMartijn642","All rights reserved","*",,"durabilitytooltip-1.1.6-fabric-mc1.21.11.jar","Durability Tooltip shows you the durability of an item!"
