@@ -25,6 +25,7 @@
 | 1.8 | — | 新增 Terralith 汉化 1.21.11 资源包（95 条生物群系中文名，pack_format 75） | 加 |
 | 1.9 | — | 新增 biome-title 1.0.1-beta 模组（进入新生物群系显示标题，含中文）；移除失效的 Terralith Language Fix 1.1.1 资源包 | 加 |
 | 1.10 | — | 新增「群系俏皮话 1.0」资源包（160 条副标题：原版 65 + Terralith 95）；biome-title 副标题切到 TIPS | 加 |
+| 1.10.1 | — | biome-title 颜色改为 FROM_CONFIG，160 个群系各配主题色 | 改 |
 
 > 1.5.3 之前的工具类提交（发版脚本、modlist 脚本）不涉及游戏内容，未单独占版本号。
 > 从 1.5.3 起，任何提交都要打 tag。
