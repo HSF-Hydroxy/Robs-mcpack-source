@@ -41,3 +41,4 @@
 | 1.16.1 | — | 移除 craft-spawn-eggs（三端）；附魔相关模组盘点 | 删 |
 | 1.16.2 | — | 删除 enchantix（实为旧版 JEI）；mineable-spawner 换成 GetSpawners（丝线镐挖下保留刷怪类型） | 换 |
 | 1.16.3 | — | enchant-icons 改回罗马数字（v1.4）；新增 DNT 附魔汉化 1.0 | 改 |
+| 1.16.4 | — | D&N 删除全部 34 个附魔（jar 打补丁为 -patched）；biome-title 改名 -patched；移除 DNT 汉化包 | 删 |
