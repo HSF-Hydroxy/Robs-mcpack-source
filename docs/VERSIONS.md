@@ -40,3 +40,4 @@
 | 1.16 | — | 清理调试版本：移除 RUtils 0.3.0 与「樱花木家具」资源包（净零改动），保留 Carry On 去减速补丁、群系名称注释 2.0、biome title 每群系只弹一次；hsf-enchant 独立开发不入库 | 改 |
 | 1.16.1 | — | 移除 craft-spawn-eggs（三端）；附魔相关模组盘点 | 删 |
 | 1.16.2 | — | 删除 enchantix（实为旧版 JEI）；mineable-spawner 换成 GetSpawners（丝线镐挖下保留刷怪类型） | 换 |
+| 1.16.3 | — | enchant-icons 改回罗马数字（v1.4）；新增 DNT 附魔汉化 1.0 | 改 |
