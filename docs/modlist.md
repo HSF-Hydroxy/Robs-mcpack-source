@@ -104,12 +104,12 @@
 | Farming for Blockheads | 21.11.5 | Adds a seed market with a search bar and a scrolling grid and more farming utilities. |
 | GetSpawners | 1.0.0 | Move mob spawners with Silk Touch. |
 | Grind Enchantments | 4.1.0+1.21.11-pre2 | This mod adds a few new features to the grindstone. |
+| HSF 附魔核心 | 1.1.0 | 附魔机制总改造：暴击 x2.0、近战伤害公式（锋利计入攻击伤害）、双段保护减伤（含魔法）、铁砧每级固定费用与免费改名、通用附魔（剑/斧/刀/重锤）、农夫乐事刀与重锤兼容、Punchy 动作。整合 TaxFreeLe... |
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
-| Tax Free Levels | 1.4.16 | Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level. |
 | Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
 | Universal Enchants | 21.11.2 | Better enchantments! Use them on all tools and weapons. Infinity crossbow, or looting trident anyone? |
 | Waystones | 21.11.4 | Teleport back to activated waystones. For Survival, Adventure or Servers. |
@@ -148,7 +148,7 @@
 - Clangor Dungeons Soundpack v2.0.0.zip
 - Distant Horizons汉化材质包2.4.3-1.16.5-1.21.11.zip
 - Emissive Glowing Ores (26.3).zip
-- enchant-icons-1.21.11-v1.3.zip
+- enchant-icons-1.21.11-v1.4.zip
 - Fast Better Grass.zip
 - Fluid & Foolish 1.0.1.zip
 - Just 3D Potions 1.2.zip
