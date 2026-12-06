@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **83** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **82** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -8,7 +8,7 @@
 | 光影与渲染 | 6 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
-| 背包与仓库 | 6 |
+| 背包与仓库 | 5 |
 | HUD 与界面 | 11 |
 | 玩法与生存 | 20 |
 | 音效 | 1 |
@@ -63,14 +63,13 @@
 | Xaero's Minimap | 26.6.2 | The most vanilla-looking minimap for Minecraft. |
 | Xaero's World Map | 1.47.2 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
 
-## 背包与仓库 (6)
+## 背包与仓库 (5)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Inventory HUD + | 3.4.29 | This mod will show you your inventory while playing. Enjoy! |
 | Inventory Profiles Next | 2.2.3 | Inventory Profiles Next |
 | Just Enough Items | 27.38.0.97 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
-| Just Enough Items | 27.4.0.15 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
 | TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
 
@@ -103,10 +102,10 @@
 | Dungeons and Taverns | 1-v5.1.0 | A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world. |
 | Farmer's Delight | 1.21.11-3.4.6+refabricated | A cozy expansion to farming and cooking! |
 | Farming for Blockheads | 21.11.5 | Adds a seed market with a search bar and a scrolling grid and more farming utilities. |
+| GetSpawners | 1.0.0 | Move mob spawners with Silk Touch. |
 | Grind Enchantments | 4.1.0+1.21.11-pre2 | This mod adds a few new features to the grindstone. |
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
-| Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
