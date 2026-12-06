@@ -5,7 +5,7 @@
 	color: "WHITE"
 	colorType: "FROM_CONFIG"
 	customColor: "#FFFFFF"
-	displayCooldown: 20
+	displayCooldown: 200
 	checkIntervalTicks: 5
 	fadeIn: 10
 	stay: 70

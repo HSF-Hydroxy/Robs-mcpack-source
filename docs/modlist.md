@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **85** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **84** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | 地图 | 4 |
 | 背包与仓库 | 6 |
 | HUD 与界面 | 12 |
-| 玩法与生存 | 21 |
+| 玩法与生存 | 20 |
 | 音效 | 1 |
 | 库与前置 | 16 |
 
@@ -80,7 +80,7 @@
 | --- | --- | --- |
 | 3d-Skin-Layers | 1.10.1 | Renders the player skin layer in 3d |
 | AppleSkin | 3.0.7+mc1.21.11 | Adds various food-related HUD improvements |
-| Biome title | 1.0.1-beta-build_1 | This mod displays the biomes you pass by |
+| Biome title | 1.0.1-beta-build_1-rutils | This mod displays the biomes you pass by |
 | Bookshelf Inspector | 2.4 | Inspect any book in a chiseled bookshelf. |
 | Craft Spawn Eggs | 1-v2.3.1 | Adds a crafting recipe for every spawm egg |
 | Durability Tooltip | 1.1.6 | Durability Tooltip shows you the durability of an item! |
@@ -91,7 +91,7 @@
 | NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (21)
+## 玩法与生存 (20)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -110,7 +110,6 @@
 | Mineable Spawner | 1-v2.3.6 | Mine spawners with a pickaxe (spawn eggs drop too!) Configurable |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
-| RUtils | 0.3.0 | Small, zero-intrusion utilities for Fabric 1.21.11. Runs on both client and dedicated server; declares no m... |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
 | Tax Free Levels | 1.4.16 | Flattens anvil and enchantment costs, removes the anvil limit and makes renaming items always cost 1 level. |
 | Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
@@ -168,7 +167,7 @@
 - Waystones Emissive.zip
 - xaero的地图汉化.zip
 - 农夫乐事汉化修正 1.0.zip
-- 群系俏皮话 2.0.zip
+- 群系名称注释 2.0.zip
 
 ## 光影 (1)
 
