@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **84** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **83** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -9,7 +9,7 @@
 | 动画与模型 | 3 |
 | 地图 | 4 |
 | 背包与仓库 | 6 |
-| HUD 与界面 | 12 |
+| HUD 与界面 | 11 |
 | 玩法与生存 | 20 |
 | 音效 | 1 |
 | 库与前置 | 16 |
@@ -74,7 +74,7 @@
 | TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
 
-## HUD 与界面 (12)
+## HUD 与界面 (11)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -82,7 +82,6 @@
 | AppleSkin | 3.0.7+mc1.21.11 | Adds various food-related HUD improvements |
 | Biome title | 1.0.1-beta-build_1-rutils | This mod displays the biomes you pass by |
 | Bookshelf Inspector | 2.4 | Inspect any book in a chiseled bookshelf. |
-| Craft Spawn Eggs | 1-v2.3.1 | Adds a crafting recipe for every spawm egg |
 | Durability Tooltip | 1.1.6 | Durability Tooltip shows you the durability of an item! |
 | IMBlocker | 6.2.3 | Blocks Input Methods when you're not using it. 在你不打字的时候自动关闭输入法 |
 | Jade | 21.1.1+fabric | Minecraft mod shows what you are looking at. (Hwyla fork) |
