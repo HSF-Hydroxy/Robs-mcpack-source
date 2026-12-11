@@ -42,6 +42,10 @@
 | 1.16.2 | — | 删除 enchantix（实为旧版 JEI）；mineable-spawner 换成 GetSpawners（丝线镐挖下保留刷怪类型） | 换 |
 | 1.16.3 | — | enchant-icons 改回罗马数字（v1.4）；新增 DNT 附魔汉化 1.0 | 改 |
 | 1.16.4 | — | D&N 删除全部 34 个附魔（jar 打补丁为 -patched）；biome-title 改名 -patched；移除 DNT 汉化包 | 删 |
-| 1.17 | 鍖?hsf-enchant 1.1.0锛敱鍐版湰鍔跺湰鍨嬪? 鍒犻櫎 TaxFreeLevels | 鍒?|n| 1.17.1 | 鐘?hsf-enchant 1.1.1锛敱鍐版湰鍨嬪? 鍒犻櫎鍏ㄥ笣€? | 鐘?|n| 1.17.2 | 鐘?hsf-enchant 1.1.2锛堜祴鍔跺湰鍨嬪? 鍒犻櫎鍏ㄥ笣€? | 鐘?|n| 1.17.3 | 鐘?hsf-enchant 1.1.3锛堜祴鍔跺湰鍨嬪? 鍒犻櫎鍏ㄥ笣€? | 鐘?|n
-| 1.17.4 | 小 | 农夫乐事 6 把刀基础伤害改为对应材质剑数值（knifeItem 0.5f→3.0f，直接改本体 jar） | 改 |
-| 1.17.5 | 补丁 | 农夫乐事刀不再能附魔横扫之刃（本体 sweeping 标签移除 knives，保留平底锅） | 改 |
+| 1.17 | acf9e01 | 新增 hsf-enchant 1.1.0（附魔 / 伤害 / 护甲 / 经验 / 铁砧重写），移除 TaxFreeLevels | 加 |
+| 1.17.1 | 495cda4 | hsf-enchant 1.1.1（撤销弓弩吃锋利，弓弩只吃力量 / 穿透） | 修 |
+| 1.17.2 | 1700237 | hsf-enchant 1.1.2（修复 mixins.json BOM 导致的启动崩溃） | 修 |
+| 1.17.3 | 0c24807 | hsf-enchant 1.1.3（铁砧费用改用 @Inject + @Shadow levelCost，修复 clamp 目标注入失败） | 修 |
+| 1.17.4 | 61e6c06 | 农夫乐事 6 把刀基础伤害对齐对应材质剑（knifeItem 0.5f → 3.0f） | 改 |
+| 1.17.5 | 6e60fc6 | 农夫乐事刀不再能附魔横扫之刃（本体 sweeping 标签移除 knives） | 改 |
+| 1.18 | — | 新增氕 Protium 丙寅·立春（附魔 / 伤害 / 护甲 / 铁砧重写 + 砂轮附魔书转移），移除 grind-enchantments | 加 |
