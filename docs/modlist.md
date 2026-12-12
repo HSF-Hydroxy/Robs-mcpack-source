@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **90** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **89** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -8,7 +8,7 @@
 | 光影与渲染 | 6 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
-| 背包与仓库 | 8 |
+| 背包与仓库 | 7 |
 | HUD 与界面 | 11 |
 | 玩法与生存 | 23 |
 | 音效 | 1 |
@@ -64,7 +64,7 @@
 | Xaero's Minimap | 26.6.2 | The most vanilla-looking minimap for Minecraft. |
 | Xaero's World Map | 1.47.2 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
 
-## 背包与仓库 (8)
+## 背包与仓库 (7)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -73,7 +73,6 @@
 | Just Enough Items | 27.38.0.97 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
 | Liteminer | 3.5.0+1.21.11 | A veinmining mod. |
 | Liteminer Extra Shapes | 1.2.1 | New mining patterns for Liteminer with in-game configuration. |
-| LiteminerConfig+ | 0.4.1 | Better config for Liteminer! |
 | TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
 
