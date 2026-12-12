@@ -7,7 +7,7 @@
 <!--start:mcman-server-->
 | Version | Type                            | Loader   |
 | ------- | ------------------------------- | -------- |
-| 1.21.11 | [Fabric](https://fabricmc.net/) | `0.19.3` |
+| 1.21.11 | [Fabric](https://fabricmc.net/) | `0.19.5` |
 <!--end:mcman-server-->
 
 ## Mods

@@ -3,7 +3,7 @@ mc_version = "1.21.11"
 
 [jar]
 type = "fabric"
-loader = "0.19.3"
+loader = "0.19.5"
 installer = "latest"
 
 [variables]

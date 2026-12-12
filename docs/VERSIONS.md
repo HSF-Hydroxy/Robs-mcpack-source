@@ -70,3 +70,4 @@
 | 1.23.2 | — | 氘 改为“真合并”：FarmersDelight 3.6.16 / Mo Glass 1.12 / DQ Pet Totem 1.0.1 的类与资源全部复制进 氘 甲子·雨水，注册命名空间统一改为 `deuterium`（物品、方块、配方、标签、战利品表、语言键全部换名）；跨模组引用同步改（氕 的煎锅/刀标签、clangor 音效层、farmingforblockheads 市场 15 个条目、rightclickharvest 方块黑名单、punchy 的北极星 compat）；氕 升 乙丑·雨水 | 改 |
 | 1.23.3 | 47e1916 | 氘 甲子·惊蛰 / 氕 乙丑·惊蛰：撤回命名空间统一——FarmersDelight 与 Mo Glass 保留 `farmersdelight` / `mo_glass` 注册名（旧存档的方块与物品仍能识别），仅宠物图腾的物品改为 `deuterium`；protium、clangor、farmingforblockheads、rightclickharvest、punchy 里的 `deuterium:` 刀/煎锅引用全部改回 `farmersdelight:` | 修 |
 | 1.23.4 | — | 宠物图腾全量汉化：物品名改为「宠物图腾」，四条提示（非主人 / 挂上图腾 / 已有图腾 / 触发生效）全部改为可翻译键并在 zh_cn 落中文；补 `modmenu.nameTranslation.deuterium` 让合并后配置页也能显示中文 | 修 |
+| 1.23.5 | — | Fabric Loader 0.19.3 → **0.19.5**（为兼容要求 loader ≥ 0.19.5 的模组）：server.toml、packwiz 的 pack.toml `[versions] fabric`、服务端 /start.sh 的 FABRIC_JAR 与 /Survival 的 launcher jar、客户端 version json 两处依赖与 libraries 均已同步；本地以 0.19.5 起服验证 `Done (0.854s)` | 配置 |
