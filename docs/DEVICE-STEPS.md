@@ -1,20 +1,20 @@
 ﻿# 整合包分发与安装运行步骤（Windows）
 
-版本：1.23.4 · Minecraft 1.21.11 · Fabric Loader 0.19.5
+版本：1.24 · Minecraft 1.21.11 · Fabric Loader 0.19.5
 
 ## 一、生成安装包（在你自己的机器上做一次）
 
 ```powershell
 cd D:\Robs-mcpack-source
-.\scripts\build-mrpack.ps1 -Version 1.23.4 -Note "1.23.4 宠物图腾汉化"
+.\scripts\build-mrpack.ps1 -Version 1.24 -Note "1.23.4 宠物图腾汉化"
 ```
 
-产物：`D:\Robs-mcpack-source\dist\Hydroxy Integrated-1.23.4.mrpack`（约 135 MB）。
+产物：`D:\Robs-mcpack-source\dist\Hydroxy Integrated-1.24.mrpack`（约 135 MB）。
 
 校验（可选，传完后在目标机对比）：
 
 ```powershell
-Get-FileHash -LiteralPath ".\Hydroxy Integrated-1.23.4.mrpack" -Algorithm SHA256
+Get-FileHash -LiteralPath ".\Hydroxy Integrated-1.24.mrpack" -Algorithm SHA256
 ```
 
 ## 二、把文件送到目标设备
@@ -30,7 +30,7 @@ Get-FileHash -LiteralPath ".\Hydroxy Integrated-1.23.4.mrpack" -Algorithm SHA256
 
 ### Prism Launcher
 1. 打开 Prism → 左上 `Add Instance` → `Import from file`。
-2. 选中 `Hydroxy Integrated-1.23.4.mrpack` → 起名 → OK。
+2. 选中 `Hydroxy Integrated-1.24.mrpack` → 起名 → OK。
 3. 首次启动前：`Edit` → `Settings` → `Java` 选 **Java 21**（Temurin 21 或 Microsoft 21）。
 4. `Settings` → `Memory` 建议 **4096–6144 MB**（视机器内存）。
 

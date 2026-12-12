@@ -1,11 +1,11 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **90** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **89** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 性能优化 | 17 |
-| 光影与渲染 | 6 |
+| 光影与渲染 | 5 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
 | 背包与仓库 | 7 |
@@ -36,7 +36,7 @@
 | Sodium Extra | 0.8.3+mc1.21.11 | Features that shouldn't be in Sodium. |
 | spark | 1.10.170 | spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies. |
 
-## 光影与渲染 (6)
+## 光影与渲染 (5)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -44,7 +44,6 @@
 | Distant Horizons | 3.3.3 | This mod generates and renders simplified terrain beyond the normal view distance at a low performance cost... |
 | Iris | 1.10.4+mc1.21.11 | A modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs |
 | LambDynamicLights | 4.9.1+1.21.11 | The most feature-complete dynamic lighting mod. |
-| Mo Glass | 1.12-MC1.21.11 | Adds glass stairs and glass slabs to Minecraft. |
 | Visuality | 0.7.12+1.21.11 | Little visual improvements by adding a bunch of new particles. |
 
 ## 动画与模型 (3)
@@ -102,14 +101,13 @@
 | Convenient mobGriefing | 2.2.0 | Gives more control over the mobGriefing game rule by splitting it into four. |
 | Crafting+ | 26.2 | 319 Quick and Enhanced Crafting Recipes |
 | CreeperFireworks | 1.0.2.1 | Replaces creeper griefing with a configurable set of options. |
-| DQ's Pet Totem | 1.0.1 | Give your pets a totem that saves them from a lethal hit, just like a Totem of Undying. Fabric port of the ... |
 | Dungeons and Taverns | 1-v5.1.0 | A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world. |
-| Farmer's Delight | 1.21.11-3.4.6+refabricated | A cozy expansion to farming and cooking! |
 | Farming for Blockheads | 21.11.5 | Adds a seed market with a search bar and a scrolling grid and more farming utilities. |
 | GetSpawners | 1.0.0 | Move mob spawners with Silk Touch. |
 | Gouge | 1.8.5 | Slam your pickaxe into a wall to save yourself from a fatal fall. |
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
+| MineVegas Casino | 1.0.4 | Des jeux de casino pour Minecraft : blackjack, roulette, machine à sous, Derby des canards, roue de la fort... |
 | Nature Elytras | 1.0.4+1.21.11 | Adds three nature-themed Elytras for unpowered gliding. Firework Rockets cannot be used while they are equi... |
 | Player Charge Jump | 3.1.1 | Ports the horse charge jump mechanic directly to the player character. |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
@@ -119,7 +117,8 @@
 | Trading Post | 21.11.0 | Rule the village! Trade with every villager at once! |
 | Waystones | 21.11.4 | Teleport back to activated waystones. For Survival, Adventure or Servers. |
 | World Alive | 1.2.1 | Ambient birds and wildlife that bring your world to life: flocking birds, bugs, geckos, spiders, shimmering... |
-| 氕-乙丑-立春 | 乙丑-立春 | 氕 — Hydroxy 的附魔机制改革。 |
+| 氘-甲子-春分 | 甲子-春分 | 农夫乐事 3.6.16（含刀 3.0 伤害补丁）+ Mo Glass + 宠物图腾，合并为单一模组；仅宠物图腾的物品改到 deuterium 命名空间。 |
+| 氕-乙丑-惊蛰 | 乙丑-惊蛰 | 氕 — Hydroxy 的附魔机制改革。 |
 
 ## 音效 ()
 
@@ -149,7 +148,7 @@
 | SuperMartijn642's Config Library | 1.1.8 | Config Lib makes dealing with config files just a bit easier. |
 | YetAnotherConfigLib | 3.8.2+1.21.11-fabric | YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft. |
 
-## 资源包 (23)
+## 资源包 (22)
 
 - Better Lanterns v1.3.1 - 1.21.11.zip
 - Better-Leaves-(Programmer-Art)-9.5.zip
@@ -162,7 +161,6 @@
 - Just 3D Potions 1.2.zip
 - Low Shield.zip
 - LowOnFire v1.21.11§8.zip
-- Polaris1.5-FD-Knives.zip
 - Re-covered.zip
 - Re-covered.zip.rpo
 - Redstone Tweaks 2.5.3.zip
