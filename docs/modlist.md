@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **89** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **90** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | 地图 | 4 |
 | 背包与仓库 | 8 |
 | HUD 与界面 | 11 |
-| 玩法与生存 | 22 |
+| 玩法与生存 | 23 |
 | 音效 | 1 |
 | 库与前置 | 17 |
 
@@ -93,10 +93,11 @@
 | NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (22)
+## 玩法与生存 (23)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
+| Bartering Station | 21.11.0 | Still running around bartering manually? Let's put those lazy piglins to work instead! |
 | Carpet Mod | 1.4.194+v251223 | Carpet made out of fabric |
 | Carry On | 2.9.2 | Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place si... |
 | Convenient mobGriefing | 2.2.0 | Gives more control over the mobGriefing game rule by splitting it into four. |

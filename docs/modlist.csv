@@ -48,6 +48,7 @@
 "库与前置","respackopts","Resource Pack Options","4.14.1","JFronny","MIT","*",,"respackopts-4.14.1.jar","Config menus for resource packs"
 "库与前置","supermartijn642configlib","SuperMartijn642's Config Library","1.1.8","SuperMartijn642","All rights reserved","*",,"supermartijn642configlib-1.1.8-fabric-mc1.21.11.jar","Config Lib makes dealing with config files just a bit easier."
 "库与前置","yet_another_config_lib_v3","YetAnotherConfigLib","3.8.2+1.21.11-fabric","isXander","LGPL-3.0-or-later","*",,"yacl-3.8.2+1.21.11-fabric.jar","YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft."
+"玩法与生存","barteringstation","Bartering Station","21.11.0","Fuzs","MPL-2.0","*",,"BarteringStation-v21.11.0-mc1.21.11-Fabric.jar","Still running around bartering manually? Let's put those lazy piglins to work instead!"
 "玩法与生存","carpet","Carpet Mod","1.4.194+v251223","gnembon, ...","MIT","*",,"fabric-carpet-1.21.11-1.4.194+v251223.jar","Carpet made out of fabric"
 "玩法与生存","carryon","Carry On","2.9.2","Tschipp, Purplicious_Cow","GNU LGPLv3","*",,"carryon-fabric-1.21.11-2.9.2-patched.jar","Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands."
 "玩法与生存","convenient-mobgriefing","Convenient mobGriefing","2.2.0","A5b84","LGPL-3.0-or-later","*",,"convenient-mobgriefing-2.2.0.jar","Gives more control over the mobGriefing game rule by splitting it into four."
