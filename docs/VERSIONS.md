@@ -63,3 +63,4 @@
 | 1.20.1 | — | 删除 Diggus Maximus Reborn 1.7.7（与 Liteminer 功能重复） | 改 |
 | 1.21 | — | 新增 Bartering Station 21.11.0（猪灵交易站，自动以物易物） | 加 |
 | 1.21.1 | — | 移除 LiteminerConfig+（0.4.1 dev 版未带 refmap，@Shadow 找不到 StaircaseDownWalker.addIfWithinLimit，客户端启动即崩） | 修 |
+| 1.22 | — | 新增 DQ's Pet Totem 1.0.1（宠物不死图腾，三端） | 加 |
