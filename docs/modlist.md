@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **90** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **89** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | 地图 | 4 |
 | 背包与仓库 | 8 |
 | HUD 与界面 | 11 |
-| 玩法与生存 | 23 |
+| 玩法与生存 | 22 |
 | 音效 | 1 |
 | 库与前置 | 17 |
 
@@ -93,7 +93,7 @@
 | NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (23)
+## 玩法与生存 (22)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -102,7 +102,6 @@
 | Convenient mobGriefing | 2.2.0 | Gives more control over the mobGriefing game rule by splitting it into four. |
 | Crafting+ | 26.2 | 319 Quick and Enhanced Crafting Recipes |
 | CreeperFireworks | 1.0.2.1 | Replaces creeper griefing with a configurable set of options. |
-| Diggus Maximus Reborn | 1.7.7 | Mine ores more better! |
 | Dungeons and Taverns | 1-v5.1.0 | A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world. |
 | Farmer's Delight | 1.21.11-3.4.6+refabricated | A cozy expansion to farming and cooking! |
 | Farming for Blockheads | 21.11.5 | Adds a seed market with a search bar and a scrolling grid and more farming utilities. |

@@ -60,3 +60,4 @@
 | 1.19.5 | — | 氕-甲子-夏至：砂轮抄附魔时书在左/右都只消耗 1 本，装备留槽剥成白板（修复书在右槽时整摞书被清空） | 修 |
 | 1.19.6 | — | 移除 UniversalEnchants（改为并入氕）；氕-乙丑-立春：锋利/亡灵/节肢可用于斧、铁砧真正可叠保护/靴子/弓/弩/激流附魔，并删掉附魔台固定 1/2/3 级与清零原版保护两处超出规范的机制 | 改 |
 | 1.20 | — | 新增 9 个模组（tradingpost、natureelytras、gouge、playerchargejump、world_alive、leavesbegone、liteminer、liteminer-extra-shapes、LiteminerConfig+）并补前置 amber 11.7.0 | 加 |
+| 1.20.1 | — | 删除 Diggus Maximus Reborn 1.7.7（与 Liteminer 功能重复） | 改 |
