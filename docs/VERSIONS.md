@@ -65,3 +65,4 @@
 | 1.21.1 | — | 移除 LiteminerConfig+（0.4.1 dev 版未带 refmap，@Shadow 找不到 StaircaseDownWalker.addIfWithinLimit，客户端启动即崩） | 修 |
 | 1.22 | — | 新增 DQ's Pet Totem 1.0.1（宠物不死图腾，三端） | 加 |
 | 1.22.1 | — | 清理 D&T 数据包残留引用：删掉引用已移除 34 个附魔的 129 个 function/advancement 文件、修补 38 张战利品表（把失效的附魔标签换成随机附魔、剔除指向已删表的条目），启动日志 nova_structures 报错归零 | 修 |
+| 1.23 | — | 三个模组收进 氘（Deuterium）甲子·立春：FarmersDelight 升级 3.6.16 并打回刀伤害 3.0 补丁（旧版 3.4.6、Pet Totem、Mo Glass 三个独立 jar 移除）、Mo Glass 1.12、DQ Pet Totem 1.0.1（新增简中）；punchy 内置动作包 + Polaris 刀包合并为「Punchy-Polaris 总包」，补 sword_idle 修“切刀后要左键一次才播检视” | 加 |
