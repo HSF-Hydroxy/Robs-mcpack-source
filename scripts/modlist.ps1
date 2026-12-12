@@ -28,15 +28,15 @@ if (-not (Test-Path $modsDir)) { throw '缺少 config\mods' }
 
 # 分类规则：第一条命中的生效。pattern 匹配「去掉 _ - 空格并小写」后的 id+name。
 $Rules = @(
-    @{ cat = '性能优化';   pattern = 'sodium|lithium|immediatelyfast|entityculling|dynamicfps|smoothboot|moreculling|cullleaves|lazydfu|ferritecore|modernfix|noisium|krypton|memoryleakfix|enhancedblockentities|alternatecurrent|clumps|fastchest|fastleafdecay|spark' }
+    @{ cat = '性能优化';   pattern = 'sodium|lithium|immediatelyfast|entityculling|dynamicfps|smoothboot|moreculling|cullleaves|lazydfu|ferritecore|modernfix|noisium|krypton|memoryleakfix|enhancedblockentities|alternatecurrent|clumps|fastchest|fastleafdecay|spark|leavesbegone' }
     @{ cat = '光影与渲染'; pattern = 'iris|optifine|continuum|complementary|lambdynamiclights|dynamiclights|distanthorizons|visuality|moglass|emissive|continuity|canvas|shaders|polytone' }
     @{ cat = '动画与模型'; pattern = 'punchy|punchymoves|fwa' }
     @{ cat = '地图';       pattern = 'xaero|journeymap|voxelmap|mapmod|worldmap|minimap|zoom' }
     @{ cat = '背包与仓库'; pattern = 'inventory|travelersbackpack|sophisticated|storagedrawers|appliedenergistics|rebornstorage|jei|justenoughitems|emi|trashslot' }
     @{ cat = 'HUD 与界面'; pattern = 'jade|minihud|durabilitytooltip|skinlayers|modmenu|chathuds|chatheads|sidebar|transition|craftspawneggs|tweakeroo|appleskin|enchantix|bookshelfinspector|imblocker|keybing|biometitle' }
-    @{ cat = '玩法与生存';   pattern = 'waystone|warp|tpa|home|claims|ftb|ultimine|veinminer|diggus|spawner|oneblock|mobgriefing|grind|taxfree|universal|enchant|luckperms|structure|dungeons|terralith|farmersdelight|carpet|corpses|gravestone|spiceoffabric|litematica|locomotion|silk|creeperfireworks|farmingforblockheads|kleeslabs|rightclickharvest|tradecycling|crafting|carryon' }
+    @{ cat = '玩法与生存';   pattern = 'waystone|warp|tpa|home|claims|ftb|ultimine|veinminer|diggus|spawner|oneblock|mobgriefing|grind|taxfree|universal|enchant|luckperms|structure|dungeons|terralith|farmersdelight|carpet|corpses|gravestone|spiceoffabric|litematica|locomotion|silk|creeperfireworks|farmingforblockheads|kleeslabs|rightclickharvest|tradecycling|crafting|carryon|tradingpost|natureelytras|gouge|playerchargejump|worldalive|liteminer|extrashapes|liteminerconfig|protium|氕' }
     @{ cat = '音效';       pattern = 'clangor|sound|audio|ambience|music' }
-    @{ cat = '库与前置';   pattern = 'fabricapi|fabriclanguagekotlin|architectury|balm|clothconfig|puzzleslib|supermartijn|libjf|midnightlib|malilib|playeranimationlibrary|strawberrylib|forgeconfigapiport|yacl|yetanotherconfiglib|collective|respackopts|libipn|indium|jamlib|resourceful' }
+    @{ cat = '库与前置';   pattern = 'fabricapi|fabriclanguagekotlin|architectury|balm|clothconfig|puzzleslib|supermartijn|libjf|midnightlib|malilib|playeranimationlibrary|strawberrylib|forgeconfigapiport|yacl|yetanotherconfiglib|collective|respackopts|libipn|indium|jamlib|resourceful|amber' }
 )
 
 function Get-Category($id, $name) {

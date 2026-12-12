@@ -1,20 +1,20 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **82** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **90** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
-| 性能优化 | 16 |
+| 性能优化 | 17 |
 | 光影与渲染 | 6 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
-| 背包与仓库 | 5 |
+| 背包与仓库 | 8 |
 | HUD 与界面 | 11 |
-| 玩法与生存 | 20 |
+| 玩法与生存 | 23 |
 | 音效 | 1 |
-| 库与前置 | 16 |
+| 库与前置 | 17 |
 
-## 性能优化 (16)
+## 性能优化 (17)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -27,6 +27,7 @@
 | ImmediatelyFast | 1.14.1+1.21.11 | Speed up and optimize immediate mode rendering in Minecraft |
 | Krypton | 0.2.10 | A Fabric mod that optimizes the Minecraft networking stack and entity tracker. |
 | lazyDFU [UNOFFICIAL PORT] | 1.1 | This is an unofficial port of the LazyDFU mod to previously unsupported versions. The original author of th... |
+| Leaves Be Gone | 21.11.0 | Quick leaf decay from cutting down trees. Built for great performance and mod compat! |
 | Lithium | 0.21.2+mc1.21.11 | Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance im... |
 | More Culling | 1.6.1 | Processes main resources. |
 | Reese's Sodium Options | 2.0.2+mc1.21.11 | Replaces Sodium's Options Screen |
@@ -52,7 +53,7 @@
 | --- | --- | --- |
 | Fancy World Animations | 1.3.12 | Adds a bunch of animations to the world to make it feel more alive. |
 | Punchy | 3.2b | First-person animations. Special thanks to Godku for the support. |
-| Punchy Moves | 1.0.9-b | Third-person character animation, shoulder camera, expressions and emotes. |
+| Punchy Moves | 1.1 | Third-person character animation, shoulder camera, expressions and emotes. |
 
 ## 地图 (4)
 
@@ -63,13 +64,16 @@
 | Xaero's Minimap | 26.6.2 | The most vanilla-looking minimap for Minecraft. |
 | Xaero's World Map | 1.47.2 | A self-writing fullscreen map which also works as an add-on to Xaero's Minimap. |
 
-## 背包与仓库 (5)
+## 背包与仓库 (8)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Inventory HUD + | 3.4.29 | This mod will show you your inventory while playing. Enjoy! |
 | Inventory Profiles Next | 2.2.3 | Inventory Profiles Next |
 | Just Enough Items | 27.38.0.97 | JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance. |
+| Liteminer | 3.5.0+1.21.11 | A veinmining mod. |
+| Liteminer Extra Shapes | 1.2.1 | New mining patterns for Liteminer with in-game configuration. |
+| LiteminerConfig+ | 0.4.1 | Better config for Liteminer! |
 | TrashSlot | 21.11.4 | Adds a trash slot to the inventory screen that allows deletion of unwanted items. |
 | Traveler's Backpack | 10.11.12 | Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more! |
 
@@ -89,7 +93,7 @@
 | NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (20)
+## 玩法与生存 (23)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -103,16 +107,19 @@
 | Farmer's Delight | 1.21.11-3.4.6+refabricated | A cozy expansion to farming and cooking! |
 | Farming for Blockheads | 21.11.5 | Adds a seed market with a search bar and a scrolling grid and more farming utilities. |
 | GetSpawners | 1.0.0 | Move mob spawners with Silk Touch. |
-| Grind Enchantments | 4.1.0+1.21.11-pre2 | This mod adds a few new features to the grindstone. |
-| HSF 附魔核心 | 1.1.0 | 附魔机制总改造：暴击 x2.0、近战伤害公式（锋利计入攻击伤害）、双段保护减伤（含魔法）、铁砧每级固定费用与免费改名、通用附魔（剑/斧/刀/重锤）、农夫乐事刀与重锤兼容、Punchy 动作。整合 TaxFreeLe... |
+| Gouge | 1.8.5 | Slam your pickaxe into a wall to save yourself from a fatal fall. |
 | KleeSlabs | 21.11.3 | Break only the half of a double slab that you're looking at. |
 | Litematica | 0.25.4 | A modern schematic mod for LiteLoader, Rift, Fabric etc. |
+| Nature Elytras | 1.0.4+1.21.11 | Adds three nature-themed Elytras for unpowered gliding. Firework Rockets cannot be used while they are equi... |
+| Player Charge Jump | 3.1.1 | Ports the horse charge jump mechanic directly to the player character. |
 | Repurposed Structures | 7.6.1+1.21.11-fabric | Adds more variations of vanilla structures and features! |
 | Right Click Harvest | 4.7.2+1.21.11 | Right click crops to harvest them - with style. |
 | Silk (All modules) | 1.11.5 | Silk is a Minecraft API for Kotlin |
 | Trade Cycling | 1.21.11-1.0.23 | The trade cycling functionality from Easy Villagers. |
-| Universal Enchants | 21.11.2 | Better enchantments! Use them on all tools and weapons. Infinity crossbow, or looting trident anyone? |
+| Trading Post | 21.11.0 | Rule the village! Trade with every villager at once! |
 | Waystones | 21.11.4 | Teleport back to activated waystones. For Survival, Adventure or Servers. |
+| World Alive | 1.2.1 | Ambient birds and wildlife that bring your world to life: flocking birds, bugs, geckos, spiders, shimmering... |
+| 氕-乙丑-立春 | 乙丑-立春 | 氕 — Hydroxy 的附魔机制改革。 |
 
 ## 音效 ()
 
@@ -120,10 +127,11 @@
 | --- | --- | --- |
 | Clangor | 2.1.4-fabric-1.21.11 | Forge your blade's voice. Drop, pack, and clash. |
 
-## 库与前置 (16)
+## 库与前置 (17)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
+| Amber | 11.7.0+1.21.11 | A library of common functionality for Minecraft modding. |
 | Architectury | 19.0.1 | A intermediary api aimed to ease developing multiplatform mods. |
 | Balm | 21.11.6 | Abstraction Layer (but not really) for Blay's multiplatform mods |
 | Cloth Config v20 | 21.11.153 | An API for config screens. |
