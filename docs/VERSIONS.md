@@ -77,3 +77,4 @@
 | 1.24.3 | — | 修复群系汉化漏翻：Terralith 的 11 个洞穴群系实际 id 是 `terralith:cave/xxx`，旧译名键写成扁平的 `terralith.xxx`，导致「虫蚀洞穴」等回落英文；两个资源包（Terralith 汉化 / 群系名称注释）各补 11 条带斜杠的规范键（biome-title 只把 `:` 换成 `.`，路径里的 `/` 原样保留） | 修复 |
 | 1.25 | — | 新增「氚」Tritium（Liteminer 微调三件套：取消连锁挖矿的饱食度消耗、每格不再扣工具耐久、连锁挖到的掉落物自动进背包）；服务端 `liteminer-common.toml` 同步 `food_exhaustion_enabled=false` / `food_exhaustion=0.0` / `drop_mode=TOGETHER` | 内容 |
 | 1.25.1 | — | 氚修正 `fabric.mod.json`：mixin 条目里的非法 `required` 字段（Loader 报 “invalid entries in mixin config entry”）改成纯字符串列表，`required:false` 留在 `tritium.mixins.json` 内；氚版本 甲子·立春 → 甲子·雨水 | 修复 |
+| 1.25.2 | — | 取消独立模组「氚」，三处改动用 mixin 直接并进 `liteminer-fabric-3.5.0+1.21.11.jar`（`liteminer.patch.mixins.json` + `com/hh360/tritium/mixin/*`）：不耗饱食度、每格不扣耐久、掉落物直接进背包；三端 jar 一致（sha256 082E4796…D929） | 修复 |
