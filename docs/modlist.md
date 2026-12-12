@@ -1,6 +1,6 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **89** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **90** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | 地图 | 4 |
 | 背包与仓库 | 7 |
 | HUD 与界面 | 11 |
-| 玩法与生存 | 24 |
+| 玩法与生存 | 25 |
 | 音效 | 1 |
 | 库与前置 | 17 |
 
@@ -91,7 +91,7 @@
 | NewVisualKeybing | 0.5.23 | The description of your mod. \nAccepts multilines. |
 | Tweakeroo | 0.27.4 | Adds a bunch of configurable client-side tweaks |
 
-## 玩法与生存 (24)
+## 玩法与生存 (25)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -117,6 +117,7 @@
 | Trading Post | 21.11.0 | Rule the village! Trade with every villager at once! |
 | Waystones | 21.11.4 | Teleport back to activated waystones. For Survival, Adventure or Servers. |
 | World Alive | 1.2.1 | Ambient birds and wildlife that bring your world to life: flocking birds, bugs, geckos, spiders, shimmering... |
+| 氚-甲子-立春 | 甲子-立春 | Liteminer 微调：不消耗饱食度、不额外消耗耐久、连锁掉落物直接进背包。 |
 | 氘-甲子-春分 | 甲子-春分 | 农夫乐事 3.6.16（含刀 3.0 伤害补丁）+ Mo Glass + 宠物图腾，合并为单一模组；仅宠物图腾的物品改到 deuterium 命名空间。 |
 | 氕-乙丑-惊蛰 | 乙丑-惊蛰 | 氕 — Hydroxy 的附魔机制改革。 |
 

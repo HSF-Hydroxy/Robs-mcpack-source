@@ -1,4 +1,4 @@
-# 版本历史
+﻿# 版本历史
 
 规则：加模组 / 加资源包 → 小版本 +1；删模组 / 改配置 / 修 bug → 补丁 +1。每次改动都打 tag。
 
@@ -75,3 +75,4 @@
 | 1.24.1 | — | 修复 CarryOn 2.9.2 的 `CarryConfig$Common$Blacklist` 类损坏（早前用字节级字符串替换 `farmersdelight:*`→`deuterium:*`，长度不一致导致常量池错位，客户端初始化时 ASM 抛 IllegalArgumentException 直接崩）；换回 ASM 修补版（PickupHandler 补丁保留，黑名单类与原版一致） | 修 |
 | 1.24.2 | — | ① 修复 Liteminer 3.5.0 的 `event/FoodExhaustion.class` 类损坏（与 1.24.1 的 CarryOn 同源问题：早前字节级改名留下坏 class，使用 HUD 时 ASM 抛异常闪退），已用原版 class 还原；② 北极星刀检视动画：去掉 6 把刀 compat 里的 `hand_in`/`hand_out`（`sword_in` 时长 6.76 秒，切刀后长时间处于“换装中”，检视被挡住，只有攻击能打断），改用 Punchy 默认换手动画 | 修 |
 | 1.24.3 | — | 修复群系汉化漏翻：Terralith 的 11 个洞穴群系实际 id 是 `terralith:cave/xxx`，旧译名键写成扁平的 `terralith.xxx`，导致「虫蚀洞穴」等回落英文；两个资源包（Terralith 汉化 / 群系名称注释）各补 11 条带斜杠的规范键（biome-title 只把 `:` 换成 `.`，路径里的 `/` 原样保留） | 修复 |
+| 1.25 | — | 新增「氚」Tritium（Liteminer 微调三件套：取消连锁挖矿的饱食度消耗、每格不再扣工具耐久、连锁挖到的掉落物自动进背包）；服务端 `liteminer-common.toml` 同步 `food_exhaustion_enabled=false` / `food_exhaustion=0.0` / `drop_mode=TOGETHER` | 内容 |
