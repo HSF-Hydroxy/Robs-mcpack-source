@@ -76,3 +76,4 @@
 | 1.24.2 | — | ① 修复 Liteminer 3.5.0 的 `event/FoodExhaustion.class` 类损坏（与 1.24.1 的 CarryOn 同源问题：早前字节级改名留下坏 class，使用 HUD 时 ASM 抛异常闪退），已用原版 class 还原；② 北极星刀检视动画：去掉 6 把刀 compat 里的 `hand_in`/`hand_out`（`sword_in` 时长 6.76 秒，切刀后长时间处于“换装中”，检视被挡住，只有攻击能打断），改用 Punchy 默认换手动画 | 修 |
 | 1.24.3 | — | 修复群系汉化漏翻：Terralith 的 11 个洞穴群系实际 id 是 `terralith:cave/xxx`，旧译名键写成扁平的 `terralith.xxx`，导致「虫蚀洞穴」等回落英文；两个资源包（Terralith 汉化 / 群系名称注释）各补 11 条带斜杠的规范键（biome-title 只把 `:` 换成 `.`，路径里的 `/` 原样保留） | 修复 |
 | 1.25 | — | 新增「氚」Tritium（Liteminer 微调三件套：取消连锁挖矿的饱食度消耗、每格不再扣工具耐久、连锁挖到的掉落物自动进背包）；服务端 `liteminer-common.toml` 同步 `food_exhaustion_enabled=false` / `food_exhaustion=0.0` / `drop_mode=TOGETHER` | 内容 |
+| 1.25.1 | — | 氚修正 `fabric.mod.json`：mixin 条目里的非法 `required` 字段（Loader 报 “invalid entries in mixin config entry”）改成纯字符串列表，`required:false` 留在 `tritium.mixins.json` 内；氚版本 甲子·立春 → 甲子·雨水 | 修复 |
