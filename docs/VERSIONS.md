@@ -93,3 +93,4 @@
 | 1.26.11 | 2026-12-13 | 调整（刀动画） | punchy 字节码补丁：InspectStateMachine.tick 的 isEquipInProgress 判定改为常量 false，长拔刀（6.7593s）期间可随时检视；其余调用点未动 |
 | 1.26.12 | 2026-12-13 | 修复（刀动画） | 撤销 punchy 字节码补丁（InspectStateMachine.class 还原官方版）；hand_in 改为 sword_in_cut（0.91s 纯动作段，去掉 5.8s 左臂空转）；保留 armKind/SWORD 标志位 |
 | 1.26.13 | 2026-12-13 | 修复（刀动画） | hand_in 改回 sword_in_settle（0.91s 动作 + 1.05s 落到 sword_idle 首帧）：sword_in_cut 结尾悬在半途，会导致持刀姿态异常 |
+| 1.26.16 | 2026-12-13 | 修复（刀持刀角度） | 去掉刀的 idle 覆盖（内置 SWORD 组本就没有 idle，我们自造的 sword_idle 拷贝导致拔刀后刀朝向怪）；hand_in 用 sword_in_cut 自然收尾，交给引擎默认待机姿态过渡 |
