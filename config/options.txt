@@ -63,7 +63,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla", "clangor_external", "continuity:default", "continuity:glass_pane_culling_fix", "cullleaves:smartleaves", "file/Better Lanterns v1.3.1 - 1.21.11.zip", "file/Better-Leaves-(Programmer-Art)-9.5.zip", "file/Clangor Dungeons Soundpack v2.0.0.zip", "file/Emissive Glowing Ores (26.3).zip", "file/Fast Better Grass.zip", "file/Just 3D Potions 1.2.zip", "file/Low Shield.zip", "file/LowOnFire v1.21.11§8.zip", "file/Re-covered.zip", "file/Redstone Tweaks 2.5.3.zip", "file/Waystones Emissive.zip", "file/visual_armor_trims_4.1.zip", "file/Fluid & Foolish 1.0.1.zip", "file/enchant-icons-1.21.11-v1.4.zip", "punchy:punchy", "file/汉化总包 1.0.zip"]
+resourcePacks:["vanilla","clangor_external","continuity:default","continuity:glass_pane_culling_fix","cullleaves:smartleaves","file/Better Lanterns v1.3.1 - 1.21.11.zip","file/Better-Leaves-(Programmer-Art)-9.5.zip","file/Clangor Dungeons Soundpack v2.0.0.zip","file/Emissive Glowing Ores (26.3).zip","file/Fast Better Grass.zip","file/Just 3D Potions 1.2.zip","file/Low Shield.zip","file/LowOnFire v1.21.11§8.zip","file/Re-covered.zip","file/Redstone Tweaks 2.5.3.zip","file/Waystones Emissive.zip","file/visual_armor_trims_4.1.zip","file/Fluid \u0026 Foolish 1.0.1.zip","file/enchant-icons-1.21.11-v1.4.zip","punchy:punchy","file/汉化总包 1.0.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:zh_cn
@@ -310,8 +310,6 @@ key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 key_key.punchy_moves.camera_toggle_v:key.keyboard.v
 key_key.punchy_moves.camera_editor:key.keyboard.f7
 key_key.punchy_moves.free_camera:key.keyboard.unknown
@@ -320,6 +318,8 @@ key_key.punchy_moves.emote.hello:key.keyboard.h
 key_key.punchy_moves.emote.hello_b:key.keyboard.j
 key_key.punchy_moves.emote.cool_emote:key.keyboard.k
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.l
+key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.unknown
+key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 soundCategory_master:1.0
 soundCategory_music:1.0
 soundCategory_record:1.0
