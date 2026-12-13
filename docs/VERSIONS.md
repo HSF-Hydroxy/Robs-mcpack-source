@@ -80,3 +80,4 @@
 | 1.25.2 | — | 取消独立模组「氚」，三处改动用 mixin 直接并进 `liteminer-fabric-3.5.0+1.21.11.jar`（`liteminer.patch.mixins.json` + `com/hh360/tritium/mixin/*`）：不耗饱食度、每格不扣耐久、掉落物直接进背包；三端 jar 一致（sha256 082E4796…D929） | 修复 |
 
 | 1.26 | — | 汉化整合：新增总资源包 `汉化总包 1.0.zip`（74 个命名空间、12,395 键），吸收原 6 个纯语言包（Terralith 汉化、群系名称注释、xaero 地图汉化、农夫乐事汉化修正、Distant Horizons 汉化、Sodium 汉化）并从启用列表移除，启用包数 26 → 21，Sodium 包原先因 `supported_formats` 只到 61 被判不兼容（`incompatibleResourcePacks`）随之消失；新增 289 条人工译文（liteminer / waystones / jamlib / amber / respackopts / 书架检视 / SmoothBoot / Dynamic FPS / TrashSlot / WorldAlive / 苦力怕烟花 / 自然鞘翅 / 蓄力跳跃 / KleeSlabs / MoreCulling / 便捷生物破坏） | 资源包 |
+| 1.26.1 | — | 汉化收尾：补齐 punchy(728)、punchy_moves(133)、Xaero 双地图(626+272)、Distant Horizons(441)、Sodium、结构名/杂项等 1,760 条缺口；74 个命名空间共 12,637 键，实测缺口 0（仅 IMBlocker 品牌名保留英文）；总包 284,962 B | 修复 |
