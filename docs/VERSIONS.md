@@ -86,3 +86,4 @@
 | 1.26.4 | — | 刀拔刀动画改为按原速剪切：只保留 Polaris sword_in 的前 0.91 秒（sword_in_cut），不再等比加速（上一版压到 0.81s 破坏了缓动，观感像卡一下） | 修复 |
 | 1.26.5 | 2026-12-13 | 修复（资源包/群系名） | 汉化总包 pack.mcmeta 之前被 1.21.11 判为不兼容、整包未加载：补 min_format/max_format 后重新启用；补 Terralith 全部 95 个群系的中文名（含 11 个洞穴群系的点号键）；biome_title 配置改为游戏内有效版本并纳入整合包默认设置 |
 | 1.26.6 | 2026-12-13 | 修复（资源包） | 汉化总包 pack.mcmeta 补 supported_formats[15,97]（1.21.11 对 min_format<65 的包强制要求该字段，否则整包判损坏）；durabilitytooltip 与 New Visual Keybing 内置资源包同样补齐；options 清掉遗留的 incompatible 标记 |
+| 1.26.7 | 2026-12-13 | 修复 | 资源包 pack.mcmeta 改为 pack_format 75 / min_format 75 / max_format 97 且不带 supported_formats（1.21.11 对 min>=65 的包禁止该字段）；durabilitytooltip 与 New Visual Keybing 内置包同步修复；刀 hand_in 改用 sword_idle，消除未攻击时持刀姿态异常 |
