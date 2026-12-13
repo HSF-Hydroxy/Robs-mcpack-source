@@ -91,3 +91,4 @@
 | 1.26.9 | 2026-12-13 | 修复（刀持刀姿态） | 6 把刀的 itemSpecific 补齐 armKind=SWORD、disable_sprint_lateral_tilt=true、disable_mining_animation=true（此前缺失导致手臂姿态退化、冲刺歪斜、挖掘动画与 mining 叠加） |
 | 1.26.10 | 2026-12-13 | 调整（刀动画） | 6 把刀 hand_in 恢复为完整 sword_in（6.7593 s）；armKind/SWORD 标志位保持不变 |
 | 1.26.11 | 2026-12-13 | 调整（刀动画） | punchy 字节码补丁：InspectStateMachine.tick 的 isEquipInProgress 判定改为常量 false，长拔刀（6.7593s）期间可随时检视；其余调用点未动 |
+| 1.26.12 | 2026-12-13 | 修复（刀动画） | 撤销 punchy 字节码补丁（InspectStateMachine.class 还原官方版）；hand_in 改为 sword_in_cut（0.91s 纯动作段，去掉 5.8s 左臂空转）；保留 armKind/SWORD 标志位 |
