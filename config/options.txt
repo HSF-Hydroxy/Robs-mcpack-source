@@ -63,8 +63,8 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","clangor_external","continuity:default","continuity:glass_pane_culling_fix","cullleaves:smartleaves","file/Better Lanterns v1.3.1 - 1.21.11.zip","file/Better-Leaves-(Programmer-Art)-9.5.zip","file/Clangor Dungeons Soundpack v2.0.0.zip","file/Emissive Glowing Ores (26.3).zip","file/Fast Better Grass.zip","file/Just 3D Potions 1.2.zip","file/Low Shield.zip","file/LowOnFire v1.21.11§8.zip","file/Re-covered.zip","file/Redstone Tweaks 2.5.3.zip","file/Waystones Emissive.zip","file/visual_armor_trims_4.1.zip","file/Fluid \u0026 Foolish 1.0.1.zip","file/enchant-icons-1.21.11-v1.4.zip","punchy:punchy","file/汉化总包 1.0.zip"]
-incompatibleResourcePacks:["file/汉化总包 1.0.zip"]
+resourcePacks:["vanilla", "clangor_external", "continuity:default", "continuity:glass_pane_culling_fix", "cullleaves:smartleaves", "file/Better Lanterns v1.3.1 - 1.21.11.zip", "file/Better-Leaves-(Programmer-Art)-9.5.zip", "file/Clangor Dungeons Soundpack v2.0.0.zip", "file/Emissive Glowing Ores (26.3).zip", "file/Fast Better Grass.zip", "file/Just 3D Potions 1.2.zip", "file/Low Shield.zip", "file/LowOnFire v1.21.11§8.zip", "file/Re-covered.zip", "file/Redstone Tweaks 2.5.3.zip", "file/Waystones Emissive.zip", "file/visual_armor_trims_4.1.zip", "file/Fluid & Foolish 1.0.1.zip", "file/enchant-icons-1.21.11-v1.4.zip", "punchy:punchy", "file/汉化总包 1.0.zip"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:zh_cn
 chatVisibility:0
