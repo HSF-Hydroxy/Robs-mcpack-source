@@ -92,3 +92,4 @@
 | 1.26.10 | 2026-12-13 | 调整（刀动画） | 6 把刀 hand_in 恢复为完整 sword_in（6.7593 s）；armKind/SWORD 标志位保持不变 |
 | 1.26.11 | 2026-12-13 | 调整（刀动画） | punchy 字节码补丁：InspectStateMachine.tick 的 isEquipInProgress 判定改为常量 false，长拔刀（6.7593s）期间可随时检视；其余调用点未动 |
 | 1.26.12 | 2026-12-13 | 修复（刀动画） | 撤销 punchy 字节码补丁（InspectStateMachine.class 还原官方版）；hand_in 改为 sword_in_cut（0.91s 纯动作段，去掉 5.8s 左臂空转）；保留 armKind/SWORD 标志位 |
+| 1.26.13 | 2026-12-13 | 修复（刀动画） | hand_in 改回 sword_in_settle（0.91s 动作 + 1.05s 落到 sword_idle 首帧）：sword_in_cut 结尾悬在半途，会导致持刀姿态异常 |
