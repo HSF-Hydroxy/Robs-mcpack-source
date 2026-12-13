@@ -81,3 +81,4 @@
 
 | 1.26 | — | 汉化整合：新增总资源包 `汉化总包 1.0.zip`（74 个命名空间、12,395 键），吸收原 6 个纯语言包（Terralith 汉化、群系名称注释、xaero 地图汉化、农夫乐事汉化修正、Distant Horizons 汉化、Sodium 汉化）并从启用列表移除，启用包数 26 → 21，Sodium 包原先因 `supported_formats` 只到 61 被判不兼容（`incompatibleResourcePacks`）随之消失；新增 289 条人工译文（liteminer / waystones / jamlib / amber / respackopts / 书架检视 / SmoothBoot / Dynamic FPS / TrashSlot / WorldAlive / 苦力怕烟花 / 自然鞘翅 / 蓄力跳跃 / KleeSlabs / MoreCulling / 便捷生物破坏） | 资源包 |
 | 1.26.1 | — | 汉化收尾：补齐 punchy(728)、punchy_moves(133)、Xaero 双地图(626+272)、Distant Horizons(441)、Sodium、结构名/杂项等 1,760 条缺口；74 个命名空间共 12,637 键，实测缺口 0（仅 IMBlocker 品牌名保留英文）；总包 284,962 B | 修复 |
+| 1.26.2 | — | 刀的动作补回「切刀拔刀」：1.24.2 为解决检视不触发而删掉的 hand_in/hand_out 重新加上，但 sword_in（6.76s）压缩为 0.81s 的 sword_in_fast，拔刀明显变快不再长时间压住检视；hand_out 用内置 hand_out_sword | 修复 |
