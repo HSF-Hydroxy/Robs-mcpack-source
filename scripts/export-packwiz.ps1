@@ -18,6 +18,11 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+
+# 先把玩家的 options.txt/options.fly 同步进 config/，再导出
+$sync = Join-Path $PSScriptRoot 'sync-settings.ps1'
+if (Test-Path $sync) { & $sync }
+
 Set-Location $RepoRoot
 
 if (-not (Test-Path $Mcman)) { throw "找不到 mcman：$Mcman（可用环境变量 MCMAN 指定）" }
