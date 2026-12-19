@@ -95,3 +95,4 @@
 | 1.26.13 | 2026-12-13 | 修复（刀动画） | hand_in 改回 sword_in_settle（0.91s 动作 + 1.05s 落到 sword_idle 首帧）：sword_in_cut 结尾悬在半途，会导致持刀姿态异常 |
 | 1.26.16 | 2026-12-13 | 修复（刀持刀角度） | 去掉刀的 idle 覆盖（内置 SWORD 组本就没有 idle，我们自造的 sword_idle 拷贝导致拔刀后刀朝向怪）；hand_in 用 sword_in_cut 自然收尾，交给引擎默认待机姿态过渡 |
 | 1.26.17 | 2026-12-18 | 修复（刀拔刀收尾） | punchy 内置 polaris.animation.json：sword_in_cut 的 itemgrip_right 旋转末键 0.6481 由简写 [-1080,0,0] 改为 {"pre":[-1080,0,0],"post":[0,0,0]}；V2 采样在动作点结束后到 0.91s 保持 post 值，显式 post 0° 让拔刀收尾保持正确朝向（拔刀挥动段不变）；仅客户端 jar，待游戏实测 |
+| 1.26.18 | 2026-12-19 | 修复（刀动画收尾） | 针对 1.26.17 实测后用户新录像（拔刀收尾仍有很短的位移、空左臂会突然消失）：A. sword_in_cut 的 itemgrip_right.position 在 0.91s 末键补 [0,0,0]，让原常值 +1 偏移在拔刀中缓收，结束与零位重合；B. 新增仅六把刀映射的 loop idle `polaris_knife_idle`（0.5s、中性零姿态、timeline `dual_handed;use_keyframes_v2;`），让空左臂在拔刀后仍由动画渲染持续拥有。只改客户端 jar 内三个资源 JSON，无 class/字节码更改；根因与候选已静态核对并对照用户录像逐帧取证，待游戏实测（B 为实验性资源方案，若待机刀姿态异常先回退 B） |
