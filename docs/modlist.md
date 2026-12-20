@@ -1,10 +1,10 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **89** 个模组。
+> 由 `scripts/modlist.ps1` 自动生成，共 **88** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
-| 性能优化 | 17 |
+| 性能优化 | 16 |
 | 光影与渲染 | 5 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
@@ -14,7 +14,7 @@
 | 音效 | 1 |
 | 库与前置 | 17 |
 
-## 性能优化 (17)
+## 性能优化 (16)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
@@ -23,7 +23,6 @@
 | Dynamic FPS | 3.11.3 | Reduce resource usage while Minecraft is in the background or idle. |
 | EntityCulling | 1.12.2 | This mod uses async path-tracing to hide Tiles/Entities that are not visible. |
 | FastChest | 1.6+1.21.9 | Makes chests use static block models for improved performance. |
-| fast-leaf-decay | 1.0.0 | This is an example description! Tell everyone what your mod is about! |
 | ImmediatelyFast | 1.14.1+1.21.11 | Speed up and optimize immediate mode rendering in Minecraft |
 | Krypton | 0.2.10 | A Fabric mod that optimizes the Minecraft networking stack and entity tracker. |
 | lazyDFU [UNOFFICIAL PORT] | 1.1 | This is an unofficial port of the LazyDFU mod to previously unsupported versions. The original author of th... |
