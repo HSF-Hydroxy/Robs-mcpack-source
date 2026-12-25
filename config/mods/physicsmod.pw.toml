@@ -1,0 +1,14 @@
+name = "Physics Mod"
+filename = "physics-mod-3.1.41-mc-1.21.11-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "92d1bb33ee72b4302fbdb0ce4591883bf6ac82a415143ad9693e9efe1539cffbe01f8e23232a9a3ed249b8148d4c9a0a0eed6cec0bb4e5e76936631abf36f67a"
+mode = "url"
+url = "https://cdn.modrinth.com/data/Xy8aRQKS/versions/xWwTiLMI/physics-mod-3.1.41-mc-1.21.11-fabric.jar"
+
+[update]
+[update.modrinth]
+mod-id = "Xy8aRQKS"
+version = "xWwTiLMI"

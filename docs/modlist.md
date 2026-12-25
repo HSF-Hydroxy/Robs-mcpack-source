@@ -1,11 +1,11 @@
 # 模组清单
 
-> 由 `scripts/modlist.ps1` 自动生成，共 **87** 个模组。
+> 基于 `scripts/modlist.ps1` 在无 ARR 的仓库快照上生成的清单，人工补入仅本机客户端安装的 Physics Mod、Simple Blood 元数据（ARR 原件不入库/不随整合包分发）；共 **89** 个模组。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 性能优化 | 16 |
-| 光影与渲染 | 5 |
+| 光影与渲染 | 7 |
 | 动画与模型 | 3 |
 | 地图 | 4 |
 | 背包与仓库 | 7 |
@@ -31,18 +31,20 @@
 | More Culling | 1.6.1 | Processes main resources. |
 | Reese's Sodium Options | 2.0.2+mc1.21.11 | Replaces Sodium's Options Screen |
 | Smooth Boot | 1 | This mod enhances CPU scheduling in Minecraft. As an unofficial fork of the Smooth Boot (Reloaded) mod, it ... |
-| Sodium | 0.8.2+mc1.21.11 | Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, w... |
+| Sodium | 0.8.15+mc1.21.11 | Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, w... |
 | Sodium Extra | 0.8.3+mc1.21.11 | Features that shouldn't be in Sodium. |
 | spark | 1.10.170 | spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies. |
 
-## 光影与渲染 (5)
+## 光影与渲染 (7)
 
 | 模组 | 版本 | 说明 |
 | --- | --- | --- |
 | Continuity | 3.0.1-beta.1+1.21.11 | Continuity is a Minecraft mod that allows resource packs that use the OptiFine connected textures format, O... |
 | Distant Horizons | 3.3.3 | This mod generates and renders simplified terrain beyond the normal view distance at a low performance cost... |
-| Iris | 1.10.4+mc1.21.11 | A modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs |
+| Iris | 1.10.8+mc1.21.11 | A modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs |
 | LambDynamicLights | 4.9.1+1.21.11 | The most feature-complete dynamic lighting mod. |
+| Physics Mod | 3.1.41 | Welcome to a more destructive Minecraft than you've ever seen before! |
+| Simple Blood | 1.4.0+1.21.11 | Adds simple blood particles. |
 | Visuality | 0.7.12+1.21.11 | Little visual improvements by adding a bunch of new particles. |
 
 ## 动画与模型 (3)

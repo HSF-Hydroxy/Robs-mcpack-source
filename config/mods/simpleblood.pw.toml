@@ -1,0 +1,14 @@
+name = "Simple Blood"
+filename = "simpleblood-fabric-1.4.0+1.21.11.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "8e9b7216bca920cb46ae973338e9826edda05bcf0913aa505cd4fddd7230c304f1a464efc906dbefe09d87a6eec7fc619b887418ef70561c411a9dbef228a22a"
+mode = "url"
+url = "https://cdn.modrinth.com/data/lAKYDTAr/versions/hf8ZbazP/simpleblood-fabric-1.4.0%2B1.21.11.jar"
+
+[update]
+[update.modrinth]
+mod-id = "lAKYDTAr"
+version = "hf8ZbazP"
